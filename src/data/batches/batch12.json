@@ -1,0 +1,1322 @@
+[
+  {
+    "id": 1541,
+    "word": "accommodate",
+    "pos": "v.",
+    "meaning": "수용하다, 부응하다",
+    "collocations": [
+      "accommodate requests",
+      "accommodate up to",
+      "accommodate needs"
+    ],
+    "example": "The renovated auditorium can accommodate up to eight hundred conference attendees.",
+    "exampleKo": "개조된 강당은 최대 800명의 콘퍼런스 참석자를 수용할 수 있다.",
+    "quiz": {
+      "blankSentence": "Our logistics software was upgraded to ___ higher seasonal order volumes.",
+      "answer": "accommodate",
+      "distractors": [
+        "admonish",
+        "aggravate",
+        "allege"
+      ]
+    }
+  },
+  {
+    "id": 1542,
+    "word": "allege",
+    "pos": "v.",
+    "meaning": "(증거 없이) 주장하다, 혐의를 제기하다",
+    "collocations": [
+      "allege that",
+      "be alleged to",
+      "allege misconduct"
+    ],
+    "example": "The plaintiff's filing alleges that the vendor breached exclusivity terms.",
+    "exampleKo": "원고의 소장은 공급업체가 독점 조항을 위반했다고 주장한다.",
+    "quiz": {
+      "blankSentence": "Competitors ___ that the pricing structure unfairly restricts market entry.",
+      "answer": "allege",
+      "distractors": [
+        "ameliorate",
+        "annihilate",
+        "apprehend"
+      ]
+    }
+  },
+  {
+    "id": 1543,
+    "word": "ameliorate",
+    "pos": "v.",
+    "meaning": "개선하다, 완화하다",
+    "collocations": [
+      "ameliorate conditions",
+      "ameliorate the impact",
+      "ameliorate shortages"
+    ],
+    "example": "Flexible remote-work stipends helped ameliorate employee dissatisfaction.",
+    "exampleKo": "유연한 원격 근무 수당은 직원들의 불만을 완화하는 데 도움이 되었다.",
+    "quiz": {
+      "blankSentence": "Emergency supply airlifts were arranged to ___ component shortages.",
+      "answer": "ameliorate",
+      "distractors": [
+        "assuage",
+        "banish",
+        "buttress"
+      ]
+    }
+  },
+  {
+    "id": 1544,
+    "word": "apprehend",
+    "pos": "v.",
+    "meaning": "체포하다, 파악하다",
+    "collocations": [
+      "apprehend a suspect",
+      "fully apprehend",
+      "apprehend the scope"
+    ],
+    "example": "Authorities worked with cyber specialists to apprehend the data-breach suspects.",
+    "exampleKo": "당국은 데이터 유출 용의자들을 체포하기 위해 사이버 전문가들과 협력했다.",
+    "quiz": {
+      "blankSentence": "Few analysts were able to ___ the full complexity of the derivative contracts.",
+      "answer": "apprehend",
+      "distractors": [
+        "ascribe",
+        "assail",
+        "atone"
+      ]
+    }
+  },
+  {
+    "id": 1545,
+    "word": "ascribe",
+    "pos": "v.",
+    "meaning": "~의 탓으로 돌리다, ~에 기인한다고 보다",
+    "collocations": [
+      "ascribe to",
+      "widely ascribed to",
+      "ascribe success to"
+    ],
+    "example": "Executives ascribed the third-quarter rebound to stronger export demand.",
+    "exampleKo": "경영진은 3분기 반등을 더 강해진 수출 수요 덕분으로 돌렸다.",
+    "quiz": {
+      "blankSentence": "Analysts ___ the retailer's resilience to its early investment in e-commerce.",
+      "answer": "ascribe",
+      "distractors": [
+        "assuage",
+        "banter",
+        "beguile"
+      ]
+    }
+  },
+  {
+    "id": 1546,
+    "word": "assuage",
+    "pos": "v.",
+    "meaning": "달래다, 누그러뜨리다, 완화하다",
+    "collocations": [
+      "assuage concerns",
+      "assuage fears",
+      "assuage doubts"
+    ],
+    "example": "The CFO released detailed liquidity figures to assuage investor concerns.",
+    "exampleKo": "최고재무책임자는 투자자들의 우려를 누그러뜨리기 위해 상세한 유동성 수치를 발표했다.",
+    "quiz": {
+      "blankSentence": "Independent safety certifications helped ___ consumer doubts about the new battery.",
+      "answer": "assuage",
+      "distractors": [
+        "berate",
+        "bleach",
+        "broach"
+      ]
+    }
+  },
+  {
+    "id": 1547,
+    "word": "broach",
+    "pos": "v.",
+    "meaning": "(어려운 화제를) 꺼내다, 언급하다",
+    "collocations": [
+      "broach the subject",
+      "broach a topic",
+      "broach the issue"
+    ],
+    "example": "The union representative waited until the afternoon session to broach wage hikes.",
+    "exampleKo": "노조 대표는 임금 인상 문제를 꺼내기 위해 오후 회의까지 기다렸다.",
+    "quiz": {
+      "blankSentence": "Management hesitated to ___ the possibility of relocating the regional office.",
+      "answer": "broach",
+      "distractors": [
+        "buttress",
+        "capitulate",
+        "castigate"
+      ]
+    }
+  },
+  {
+    "id": 1548,
+    "word": "capitulate",
+    "pos": "v.",
+    "meaning": "굴복하다, 항복하다",
+    "collocations": [
+      "capitulate to",
+      "refuse to capitulate",
+      "capitulate under pressure"
+    ],
+    "example": "The board refused to capitulate to activist investors demanding a quick sale.",
+    "exampleKo": "이사회는 조기 매각을 요구하는 행동주의 투자자들에게 굴복하기를 거부했다.",
+    "quiz": {
+      "blankSentence": "Facing mounting legal fees, the defendant chose to ___ and settle out of court.",
+      "answer": "capitulate",
+      "distractors": [
+        "circumscribe",
+        "coerce",
+        "commiserate"
+      ]
+    }
+  },
+  {
+    "id": 1549,
+    "word": "coerce",
+    "pos": "v.",
+    "meaning": "강요하다, 협박하여 ~하게 하다",
+    "collocations": [
+      "coerce into",
+      "be coerced to",
+      "coerce compliance"
+    ],
+    "example": "Corporate policy strictly forbids managers from trying to coerce unpaid overtime.",
+    "exampleKo": "회사 정책은 관리자들이 무급 초과 근무를 강요하려는 시도를 엄격히 금지한다.",
+    "quiz": {
+      "blankSentence": "Regulators fined the agency for attempting to ___ clients into signing waivers.",
+      "answer": "coerce",
+      "distractors": [
+        "commend",
+        "compile",
+        "compliment"
+      ]
+    }
+  },
+  {
+    "id": 1550,
+    "word": "commend",
+    "pos": "v.",
+    "meaning": "칭찬하다, 추천하다",
+    "collocations": [
+      "commend for",
+      "highly commend",
+      "commend efforts"
+    ],
+    "example": "The president commended the engineering squad for completing the migration early.",
+    "exampleKo": "사장은 이관 작업을 조기에 완료한 엔지니어링 팀을 칭찬했다.",
+    "quiz": {
+      "blankSentence": "Auditors ___ the finance department for maintaining spotless compliance records.",
+      "answer": "commend",
+      "distractors": [
+        "comply",
+        "concoct",
+        "condone"
+      ]
+    }
+  },
+  {
+    "id": 1551,
+    "word": "condone",
+    "pos": "v.",
+    "meaning": "용납하다, 묵인하다",
+    "collocations": [
+      "condone behavior",
+      "refuse to condone",
+      "implicitly condone"
+    ],
+    "example": "Our workplace code of conduct does not condone any form of harassment.",
+    "exampleKo": "우리의 직장 행동 강령은 어떠한 형태의 괴롭힘도 용납하지 않는다.",
+    "quiz": {
+      "blankSentence": "Senior leadership made clear it would never ___ falsifying quality test logs.",
+      "answer": "condone",
+      "distractors": [
+        "confer",
+        "confide",
+        "conjure"
+      ]
+    }
+  },
+  {
+    "id": 1552,
+    "word": "confer",
+    "pos": "v.",
+    "meaning": "상의하다, 수여하다",
+    "collocations": [
+      "confer with",
+      "confer benefits",
+      "confer authority"
+    ],
+    "example": "The lead negotiator paused the meeting to confer with corporate legal counsel.",
+    "exampleKo": "수석 협상가는 사내 법률 고문과 상의하기 위해 회의를 잠시 중단했다.",
+    "quiz": {
+      "blankSentence": "The charter ___ broad oversight powers upon the independent audit committee.",
+      "answer": "confer",
+      "distractors": [
+        "consecrate",
+        "contend",
+        "contrive"
+      ]
+    }
+  },
+  {
+    "id": 1553,
+    "word": "contend",
+    "pos": "v.",
+    "meaning": "주장하다, 다투다, 맞서다",
+    "collocations": [
+      "contend that",
+      "contend with",
+      "contend for"
+    ],
+    "example": "Exporters must contend with fluctuating freight rates and stricter port inspections.",
+    "exampleKo": "수출업체들은 변동하는 운임과 더 엄격해진 항만 검사에 맞서야 한다.",
+    "quiz": {
+      "blankSentence": "Defense attorneys ___ that the patent claims are overly broad and invalid.",
+      "answer": "contend",
+      "distractors": [
+        "converge",
+        "convoke",
+        "covet"
+      ]
+    }
+  },
+  {
+    "id": 1554,
+    "word": "converge",
+    "pos": "v.",
+    "meaning": "모여들다, 수렴하다",
+    "collocations": [
+      "converge on",
+      "converge toward",
+      "opinions converge"
+    ],
+    "example": "Industry leaders will converge on Seoul next month for the clean-energy summit.",
+    "exampleKo": "업계 리더들이 청정에너지 정상회의를 위해 다음 달 서울에 모여들 것이다.",
+    "quiz": {
+      "blankSentence": "Analyst estimates ___ around an annual revenue growth rate of eight percent.",
+      "answer": "converge",
+      "distractors": [
+        "curate",
+        "deceive",
+        "decipher"
+      ]
+    }
+  },
+  {
+    "id": 1555,
+    "word": "decipher",
+    "pos": "v.",
+    "meaning": "해독하다, 판독하다",
+    "collocations": [
+      "decipher code",
+      "decipher handwriting",
+      "difficult to decipher"
+    ],
+    "example": "Data scientists built an algorithm to decipher complex customer churn patterns.",
+    "exampleKo": "데이터 과학자들은 복잡한 고객 이탈 패턴을 해독하기 위한 알고리즘을 구축했다.",
+    "quiz": {
+      "blankSentence": "Clerks struggled to ___ the faded ink on the original customs manifest.",
+      "answer": "decipher",
+      "distractors": [
+        "defer",
+        "defraud",
+        "delegate"
+      ]
+    }
+  },
+  {
+    "id": 1556,
+    "word": "defer",
+    "pos": "v.",
+    "meaning": "연기하다, 미루다, 따르다",
+    "collocations": [
+      "defer payment",
+      "defer to",
+      "defer a decision"
+    ],
+    "example": "The committee voted to defer capital expansion until interest rates stabilize.",
+    "exampleKo": "위원회는 금리가 안정될 때까지 자본 확장을 연기하기로 의결했다.",
+    "quiz": {
+      "blankSentence": "On technical compliance matters, the board tends to ___ to outside specialists.",
+      "answer": "defer",
+      "distractors": [
+        "delineate",
+        "denounce",
+        "deplore"
+      ]
+    }
+  },
+  {
+    "id": 1557,
+    "word": "delineate",
+    "pos": "v.",
+    "meaning": "상술하다, 윤곽을 그리다, 구분하다",
+    "collocations": [
+      "clearly delineate",
+      "delineate responsibilities",
+      "delineate boundaries"
+    ],
+    "example": "The partnership agreement clearly delineates each party's marketing obligations.",
+    "exampleKo": "파트너십 계약서는 각 당사자의 마케팅 의무를 명확히 규정하고 있다.",
+    "quiz": {
+      "blankSentence": "The updated handbook ___ step-by-step escalation procedures for IT incidents.",
+      "answer": "delineate",
+      "distractors": [
+        "deride",
+        "desist",
+        "deter"
+      ]
+    }
+  },
+  {
+    "id": 1558,
+    "word": "deter",
+    "pos": "v.",
+    "meaning": "단념시키다, 억제하다",
+    "collocations": [
+      "deter fraud",
+      "deter applicants",
+      "deter competitors"
+    ],
+    "example": "Strict penalty clauses were added to deter late deliveries by subcontractors.",
+    "exampleKo": "하청업체의 납품 지연을 억제하기 위해 엄격한 위약금 조항이 추가되었다.",
+    "quiz": {
+      "blankSentence": "Multi-factor authentication helps ___ unauthorized access to payroll portals.",
+      "answer": "deter",
+      "distractors": [
+        "devolve",
+        "digress",
+        "discern"
+      ]
+    }
+  },
+  {
+    "id": 1559,
+    "word": "ardent",
+    "pos": "adj.",
+    "meaning": "열렬한, 열정적인",
+    "collocations": [
+      "ardent supporter",
+      "ardent advocate",
+      "ardent proponent"
+    ],
+    "example": "The CFO is an ardent advocate of automating routine accounts-payable workflows.",
+    "exampleKo": "최고재무책임자는 일상적인 매입채무 업무 흐름을 자동화하는 것의 열렬한 지지자이다.",
+    "quiz": {
+      "blankSentence": "Even ___ supporters of the merger acknowledged the integration challenges.",
+      "answer": "ardent",
+      "distractors": [
+        "astounding",
+        "atrocious",
+        "audacious"
+      ]
+    }
+  },
+  {
+    "id": 1560,
+    "word": "audacious",
+    "pos": "adj.",
+    "meaning": "대담한, 과감한",
+    "collocations": [
+      "audacious plan",
+      "audacious goal",
+      "audacious move"
+    ],
+    "example": "Entering three European markets simultaneously was an audacious strategic move.",
+    "exampleKo": "세 개의 유럽 시장에 동시에 진출한 것은 대담한 전략적 행보였다.",
+    "quiz": {
+      "blankSentence": "The startup set an ___ target of capturing twenty percent market share in two years.",
+      "answer": "audacious",
+      "distractors": [
+        "authentic",
+        "autonomous",
+        "avaricious"
+      ]
+    }
+  },
+  {
+    "id": 1561,
+    "word": "autonomous",
+    "pos": "adj.",
+    "meaning": "자율적인, 독립적인",
+    "collocations": [
+      "autonomous division",
+      "autonomous vehicles",
+      "fully autonomous"
+    ],
+    "example": "Each regional subsidiary operates as a largely autonomous business unit.",
+    "exampleKo": "각 지역 자회사는 대체로 자율적인 사업 단위로 운영된다.",
+    "quiz": {
+      "blankSentence": "The logistics warehouse deployed ___ mobile robots to sort overnight parcels.",
+      "answer": "autonomous",
+      "distractors": [
+        "banal",
+        "benevolent",
+        "blissful"
+      ]
+    }
+  },
+  {
+    "id": 1562,
+    "word": "benevolent",
+    "pos": "adj.",
+    "meaning": "자비로운, 선의의, 자선적인",
+    "collocations": [
+      "benevolent foundation",
+      "benevolent employer",
+      "benevolent gesture"
+    ],
+    "example": "The corporation established a benevolent fund to assist employees facing emergencies.",
+    "exampleKo": "그 기업은 비상 상황에 처한 직원들을 돕기 위해 자선 기금을 설립했다.",
+    "quiz": {
+      "blankSentence": "Grants from the ___ trust finance vocational training for displaced workers.",
+      "answer": "benevolent",
+      "distractors": [
+        "boisterous",
+        "brittle",
+        "brusque"
+      ]
+    }
+  },
+  {
+    "id": 1563,
+    "word": "brusque",
+    "pos": "adj.",
+    "meaning": "퉁명스러운, 무뚝뚝한",
+    "collocations": [
+      "brusque manner",
+      "brusque reply",
+      "brusque tone"
+    ],
+    "example": "Customer service reps are coached to remain polite even when callers are brusque.",
+    "exampleKo": "고객 서비스 상담원들은 전화를 건 사람이 퉁명스럽더라도 예의를 지키도록 교육받는다.",
+    "quiz": {
+      "blankSentence": "His ___ email response inadvertently offended the prospective overseas distributor.",
+      "answer": "brusque",
+      "distractors": [
+        "callous",
+        "capacious",
+        "caustic"
+      ]
+    }
+  },
+  {
+    "id": 1564,
+    "word": "capacious",
+    "pos": "adj.",
+    "meaning": "널찍한, 수용력이 큰",
+    "collocations": [
+      "capacious warehouse",
+      "capacious trunk",
+      "capacious hall"
+    ],
+    "example": "The newly leased facility features a capacious loading bay for tractor-trailers.",
+    "exampleKo": "새로 임대한 시설은 대형 트레일러를 위한 널찍한 하역장을 갖추고 있다.",
+    "quiz": {
+      "blankSentence": "Upgrading to ___ cloud servers eliminated recurring storage bottlenecks.",
+      "answer": "capacious",
+      "distractors": [
+        "cardinal",
+        "cerebral",
+        "chivalrous"
+      ]
+    }
+  },
+  {
+    "id": 1565,
+    "word": "cardinal",
+    "pos": "adj.",
+    "meaning": "가장 중요한, 기본적인",
+    "collocations": [
+      "cardinal rule",
+      "cardinal principle",
+      "cardinal sin"
+    ],
+    "example": "Verifying client identity before disclosing account balances is a cardinal rule.",
+    "exampleKo": "계좌 잔액을 공개하기 전에 고객 신원을 확인하는 것은 가장 기본적인 원칙이다.",
+    "quiz": {
+      "blankSentence": "Data accuracy remains the ___ priority for our actuarial modeling team.",
+      "answer": "cardinal",
+      "distractors": [
+        "circumspect",
+        "clairvoyant",
+        "clumsy"
+      ]
+    }
+  },
+  {
+    "id": 1566,
+    "word": "circumspect",
+    "pos": "adj.",
+    "meaning": "신중한, 조심성 있는",
+    "collocations": [
+      "circumspect approach",
+      "remain circumspect",
+      "circumspect about"
+    ],
+    "example": "Lenders have grown more circumspect about extending unsecured commercial loans.",
+    "exampleKo": "대출 기관들은 무담보 상업 대출을 연장하는 것에 대해 더욱 신중해졌다.",
+    "quiz": {
+      "blankSentence": "Executives remained ___ when discussing unpatented prototypes with reporters.",
+      "answer": "circumspect",
+      "distractors": [
+        "cohesive",
+        "colossal",
+        "combustible"
+      ]
+    }
+  },
+  {
+    "id": 1567,
+    "word": "cohesive",
+    "pos": "adj.",
+    "meaning": "결속력 있는, 통일성 있는",
+    "collocations": [
+      "cohesive team",
+      "cohesive strategy",
+      "cohesive brand"
+    ],
+    "example": "Cross-functional workshops helped build a cohesive product development team.",
+    "exampleKo": "부서 간 워크숍은 결속력 있는 제품 개발 팀을 구축하는 데 도움이 되었다.",
+    "quiz": {
+      "blankSentence": "The rebranding initiative created a ___ visual identity across all packaging.",
+      "answer": "cohesive",
+      "distractors": [
+        "commensurate",
+        "compelling",
+        "complicit"
+      ]
+    }
+  },
+  {
+    "id": 1568,
+    "word": "compelling",
+    "pos": "adj.",
+    "meaning": "설득력 있는, 강력한, 매력적인",
+    "collocations": [
+      "compelling evidence",
+      "compelling reason",
+      "compelling case"
+    ],
+    "example": "The consulting group presented a compelling case for consolidating regional hubs.",
+    "exampleKo": "컨설팅 그룹은 지역 거점을 통합해야 하는 설득력 있는 근거를 제시했다.",
+    "quiz": {
+      "blankSentence": "Subscribers cited ad-free streaming as the most ___ feature of the premium tier.",
+      "answer": "compelling",
+      "distractors": [
+        "conciliatory",
+        "concise",
+        "congenial"
+      ]
+    }
+  },
+  {
+    "id": 1569,
+    "word": "conciliatory",
+    "pos": "adj.",
+    "meaning": "유화적인, 달래는",
+    "collocations": [
+      "conciliatory tone",
+      "conciliatory gesture",
+      "conciliatory approach"
+    ],
+    "example": "Management adopted a conciliatory tone to reopen talks with the dockworkers' union.",
+    "exampleKo": "경영진은 항만 노조와의 대화를 재개하기 위해 유화적인 태도를 취했다.",
+    "quiz": {
+      "blankSentence": "Offering an extended warranty served as a ___ gesture after the product recall.",
+      "answer": "conciliatory",
+      "distractors": [
+        "congruent",
+        "consequential",
+        "conservative"
+      ]
+    }
+  },
+  {
+    "id": 1570,
+    "word": "congruent",
+    "pos": "adj.",
+    "meaning": "일치하는, 조화로운",
+    "collocations": [
+      "congruent with",
+      "fully congruent",
+      "congruent goals"
+    ],
+    "example": "All departmental KPIs must be congruent with the corporation's five-year roadmap.",
+    "exampleKo": "모든 부서의 핵심 성과 지표는 회사의 5개년 로드맵과 일치해야 한다.",
+    "quiz": {
+      "blankSentence": "The vendor's security practices are ___ with international ISO standards.",
+      "answer": "congruent",
+      "distractors": [
+        "conspicuous",
+        "contagious",
+        "contemptuous"
+      ]
+    }
+  },
+  {
+    "id": 1571,
+    "word": "consequential",
+    "pos": "adj.",
+    "meaning": "중대한, 결과로 일어나는",
+    "collocations": [
+      "consequential decision",
+      "consequential damages",
+      "highly consequential"
+    ],
+    "example": "Selecting a new core banking vendor is the most consequential decision this year.",
+    "exampleKo": "새로운 핵심 뱅킹 공급업체를 선정하는 것은 올해 가장 중대한 결정이다.",
+    "quiz": {
+      "blankSentence": "Standard service contracts typically exclude liability for ___ business losses.",
+      "answer": "consequential",
+      "distractors": [
+        "conventional",
+        "convivial",
+        "corrosive"
+      ]
+    }
+  },
+  {
+    "id": 1572,
+    "word": "conventional",
+    "pos": "adj.",
+    "meaning": "전통적인, 관례적인, 기존의",
+    "collocations": [
+      "conventional wisdom",
+      "conventional methods",
+      "conventional energy"
+    ],
+    "example": "Electric delivery vans cost less to maintain than conventional diesel trucks.",
+    "exampleKo": "전기 배송 밴은 기존의 디젤 트럭보다 유지보수 비용이 적게 든다.",
+    "quiz": {
+      "blankSentence": "The startup bypassed ___ retail distributors by selling directly to consumers.",
+      "answer": "conventional",
+      "distractors": [
+        "counterfeit",
+        "covert",
+        "crass"
+      ]
+    }
+  },
+  {
+    "id": 1573,
+    "word": "covert",
+    "pos": "adj.",
+    "meaning": "은밀한, 비밀의",
+    "collocations": [
+      "covert operation",
+      "covert surveillance",
+      "covert agreement"
+    ],
+    "example": "Investigators uncovered a covert arrangement to inflate subcontractor invoices.",
+    "exampleKo": "조사관들은 하청업체 송장을 부풀리기 위한 은밀한 합의를 적발했다.",
+    "quiz": {
+      "blankSentence": "Competitors engaged in ___ price-fixing across regional freight corridors.",
+      "answer": "covert",
+      "distractors": [
+        "culpable",
+        "curt",
+        "cynical"
+      ]
+    }
+  },
+  {
+    "id": 1574,
+    "word": "culpable",
+    "pos": "adj.",
+    "meaning": "과실이 있는, 비난받을 만한",
+    "collocations": [
+      "legally culpable",
+      "culpable negligence",
+      "found culpable"
+    ],
+    "example": "The audit determined that two branch managers were culpable for compliance lapses.",
+    "exampleKo": "감사 결과 두 명의 지점장이 규정 준수 소홀에 대해 책임이 있는 것으로 밝혀졌다.",
+    "quiz": {
+      "blankSentence": "Firms failing to encrypt customer records may be held ___ after a breach.",
+      "answer": "culpable",
+      "distractors": [
+        "daunting",
+        "deceptive",
+        "decisive"
+      ]
+    }
+  },
+  {
+    "id": 1575,
+    "word": "daunting",
+    "pos": "adj.",
+    "meaning": "벅찬, 위압적인, 만만찮은",
+    "collocations": [
+      "daunting task",
+      "daunting challenge",
+      "daunting prospect"
+    ],
+    "example": "Migrating ten million legacy customer records over one weekend was a daunting task.",
+    "exampleKo": "주말 동안 천만 건의 구형 고객 기록을 이전하는 것은 벅찬 작업이었다.",
+    "quiz": {
+      "blankSentence": "Strict pharmaceutical regulations pose a ___ barrier for new market entrants.",
+      "answer": "daunting",
+      "distractors": [
+        "defunct",
+        "deleterious",
+        "delinquent"
+      ]
+    }
+  },
+  {
+    "id": 1576,
+    "word": "defunct",
+    "pos": "adj.",
+    "meaning": "현존하지 않는, 폐업한, 기능을 멈춘",
+    "collocations": [
+      "defunct company",
+      "now defunct",
+      "defunct airline"
+    ],
+    "example": "The holding group acquired patents from a defunct telecommunications manufacturer.",
+    "exampleKo": "그 지주 회사는 폐업한 통신 장비 제조업체로부터 특허를 인수했다.",
+    "quiz": {
+      "blankSentence": "Auditors removed several ___ vendor accounts from the active payment ledger.",
+      "answer": "defunct",
+      "distractors": [
+        "demure",
+        "derogatory",
+        "desolate"
+      ]
+    }
+  },
+  {
+    "id": 1577,
+    "word": "consecutively",
+    "pos": "adv.",
+    "meaning": "연속적으로, 잇달아",
+    "collocations": [
+      "win consecutively",
+      "run consecutively",
+      "three years consecutively"
+    ],
+    "example": "The logistics carrier won the industry safety award four years consecutively.",
+    "exampleKo": "그 물류 운송업체는 4년 연속으로 업계 안전상을 수상했다.",
+    "quiz": {
+      "blankSentence": "Production lines operated ___ across three shifts to clear the holiday backlog.",
+      "answer": "consecutively",
+      "distractors": [
+        "conspicuously",
+        "contemptuously",
+        "conversely"
+      ]
+    }
+  },
+  {
+    "id": 1578,
+    "word": "conversely",
+    "pos": "adv.",
+    "meaning": "반대로, 역으로",
+    "collocations": [
+      "conversely, however",
+      "or conversely",
+      "act conversely"
+    ],
+    "example": "Lower interest rates boost borrowing; conversely, rate hikes cool capital spending.",
+    "exampleKo": "낮은 금리는 대출을 촉진하고, 반대로 금리 인상은 자본 지출을 위축시킨다.",
+    "quiz": {
+      "blankSentence": "Strong domestic demand lifted retail sales; ___, export orders softened.",
+      "answer": "conversely",
+      "distractors": [
+        "cordially",
+        "covertly",
+        "credibly"
+      ]
+    }
+  },
+  {
+    "id": 1579,
+    "word": "diligently",
+    "pos": "adv.",
+    "meaning": "성실하게, 부지런히",
+    "collocations": [
+      "work diligently",
+      "diligently review",
+      "diligently pursue"
+    ],
+    "example": "Compliance officers worked diligently to prepare documentation before the inspection.",
+    "exampleKo": "준법 감시 담당자들은 점검 전에 서류를 준비하기 위해 성실하게 일했다.",
+    "quiz": {
+      "blankSentence": "Our procurement team ___ vets every raw-material supplier for ethical sourcing.",
+      "answer": "diligently",
+      "distractors": [
+        "discreetly",
+        "disproportionately",
+        "distinctly"
+      ]
+    }
+  },
+  {
+    "id": 1580,
+    "word": "disproportionately",
+    "pos": "adv.",
+    "meaning": "불균형적으로, 지나치게",
+    "collocations": [
+      "disproportionately affect",
+      "disproportionately high",
+      "disproportionately large"
+    ],
+    "example": "Rising shipping surcharges disproportionately affect low-margin bulk exporters.",
+    "exampleKo": "상승하는 운송 할증료는 저마진 대량 수출업체에 불균형적으로 큰 타격을 준다.",
+    "quiz": {
+      "blankSentence": "Administrative overhead grew ___ compared with actual field sales revenue.",
+      "answer": "disproportionately",
+      "distractors": [
+        "doggedly",
+        "dubiously",
+        "earnestly"
+      ]
+    }
+  },
+  {
+    "id": 1581,
+    "word": "imperatively",
+    "pos": "adv.",
+    "meaning": "필수적으로, 단호하게",
+    "collocations": [
+      "speak imperatively",
+      "act imperatively",
+      "imperatively required"
+    ],
+    "example": "The safety director spoke imperatively about halting operations during lightning storms.",
+    "exampleKo": "안전 이사는 뇌우 시 작업을 중단하는 것에 대해 단호하게 말했다.",
+    "quiz": {
+      "blankSentence": "Quality inspectors acted ___ to quarantine the defective batch before shipment.",
+      "answer": "imperatively",
+      "distractors": [
+        "impartially",
+        "implicitly",
+        "incessantly"
+      ]
+    }
+  },
+  {
+    "id": 1582,
+    "word": "incessantly",
+    "pos": "adv.",
+    "meaning": "끊임없이, 쉴 새 없이",
+    "collocations": [
+      "work incessantly",
+      "ring incessantly",
+      "rain incessantly"
+    ],
+    "example": "Customer service lines rang incessantly following the nationwide billing glitch.",
+    "exampleKo": "전국적인 청구 시스템 오류 이후 고객 서비스 전화가 끊임없이 울렸다.",
+    "quiz": {
+      "blankSentence": "Engineers worked ___ over the weekend to restore full cloud database access.",
+      "answer": "incessantly",
+      "distractors": [
+        "incidentally",
+        "inconclusively",
+        "indiscriminately"
+      ]
+    }
+  },
+  {
+    "id": 1583,
+    "word": "actuary",
+    "pos": "n.",
+    "meaning": "보험 계리사",
+    "collocations": [
+      "chief actuary",
+      "certified actuary",
+      "insurance actuary"
+    ],
+    "example": "The chief actuary recalculated pension liabilities using updated life-expectancy tables.",
+    "exampleKo": "수석 보험 계리사는 최신 기대 수명표를 사용하여 연금 부채를 재산정했다.",
+    "quiz": {
+      "blankSentence": "Underwriters rely on an ___ to price commercial property catastrophe policies.",
+      "answer": "actuary",
+      "distractors": [
+        "adjunct",
+        "admonition",
+        "adversary"
+      ]
+    }
+  },
+  {
+    "id": 1584,
+    "word": "adversary",
+    "pos": "n.",
+    "meaning": "상대방, 경쟁자, 적수",
+    "collocations": [
+      "formidable adversary",
+      "business adversary",
+      "legal adversary"
+    ],
+    "example": "Despite being fierce adversaries in court, both firms collaborated on industry standards.",
+    "exampleKo": "법정에서는 치열한 상대방이었음에도 두 회사는 업계 표준 마련에는 협력했다.",
+    "quiz": {
+      "blankSentence": "The software vendor acquired a smaller ___ to consolidate market share.",
+      "answer": "adversary",
+      "distractors": [
+        "affluence",
+        "alacrity",
+        "allegation"
+      ]
+    }
+  },
+  {
+    "id": 1585,
+    "word": "allegation",
+    "pos": "n.",
+    "meaning": "(증거 없는) 주장, 혐의",
+    "collocations": [
+      "deny allegations",
+      "investigate an allegation",
+      "serious allegation"
+    ],
+    "example": "The board hired an independent auditor to investigate every allegation of misconduct.",
+    "exampleKo": "이사회는 부정행위에 대한 모든 의혹을 조사하기 위해 독립 감사인을 고용했다.",
+    "quiz": {
+      "blankSentence": "Management issued a formal statement refuting the ___ of unfair labor practices.",
+      "answer": "allegation",
+      "distractors": [
+        "amalgamation",
+        "ambiguity",
+        "amenity"
+      ]
+    }
+  },
+  {
+    "id": 1586,
+    "word": "amnesty",
+    "pos": "n.",
+    "meaning": "사면, 면제 기간",
+    "collocations": [
+      "tax amnesty",
+      "grant amnesty",
+      "amnesty period"
+    ],
+    "example": "The municipal tax office announced a thirty-day amnesty for overdue business filings.",
+    "exampleKo": "시 세무국은 연체된 사업자 신고에 대해 30일간의 면제 기간을 발표했다.",
+    "quiz": {
+      "blankSentence": "Under the library's fee ___, overdue technical manuals may be returned penalty-free.",
+      "answer": "amnesty",
+      "distractors": [
+        "annuity",
+        "anomaly",
+        "antecedent"
+      ]
+    }
+  },
+  {
+    "id": 1587,
+    "word": "annuity",
+    "pos": "n.",
+    "meaning": "연금, 연금 보험",
+    "collocations": [
+      "fixed annuity",
+      "annuity payment",
+      "retirement annuity"
+    ],
+    "example": "Retirees may choose between a lump-sum payout or a guaranteed monthly annuity.",
+    "exampleKo": "퇴직자는 일시불 지급 또는 보장된 월간 연금 중 하나를 선택할 수 있다.",
+    "quiz": {
+      "blankSentence": "Sales of fixed-rate ___ products climbed as investors sought predictable income.",
+      "answer": "annuity",
+      "distractors": [
+        "apathy",
+        "apparatus",
+        "appraisal"
+      ]
+    }
+  },
+  {
+    "id": 1588,
+    "word": "appraisal",
+    "pos": "n.",
+    "meaning": "평가, 감정(가)",
+    "collocations": [
+      "performance appraisal",
+      "property appraisal",
+      "independent appraisal"
+    ],
+    "example": "Annual performance appraisals determine merit-based salary adjustments and bonuses.",
+    "exampleKo": "연례 성과 평가는 성과 기반 급여 조정과 보너스를 결정한다.",
+    "quiz": {
+      "blankSentence": "The lender ordered an independent ___ of the commercial warehouse before closing.",
+      "answer": "appraisal",
+      "distractors": [
+        "arrogance",
+        "artisan",
+        "aspiration"
+      ]
+    }
+  },
+  {
+    "id": 1589,
+    "word": "aspiration",
+    "pos": "n.",
+    "meaning": "열망, 포부",
+    "collocations": [
+      "career aspirations",
+      "global aspirations",
+      "fulfill aspirations"
+    ],
+    "example": "Mentorship programs help junior analysts align daily projects with career aspirations.",
+    "exampleKo": "멘토십 프로그램은 주니어 분석가들이 일상 업무를 경력 포부와 일치시키도록 돕는다.",
+    "quiz": {
+      "blankSentence": "The regional carrier outlined its ___ to launch transpacific cargo routes.",
+      "answer": "aspiration",
+      "distractors": [
+        "assent",
+        "asset",
+        "asylum"
+      ]
+    }
+  },
+  {
+    "id": 1590,
+    "word": "assent",
+    "pos": "n.",
+    "meaning": "동의, 찬성, 승인",
+    "collocations": [
+      "give assent",
+      "mutual assent",
+      "formal assent"
+    ],
+    "example": "A valid contract requires mutual assent and clear consideration from both parties.",
+    "exampleKo": "유효한 계약은 양 당사자의 상호 동의와 명확한 약인을 필요로 한다.",
+    "quiz": {
+      "blankSentence": "The board signaled its ___ to the capital restructuring plan during Friday's vote.",
+      "answer": "assent",
+      "distractors": [
+        "audit",
+        "austerity",
+        "autonomy"
+      ]
+    }
+  },
+  {
+    "id": 1591,
+    "word": "austerity",
+    "pos": "n.",
+    "meaning": "긴축, 내핍, 엄격함",
+    "collocations": [
+      "austerity measures",
+      "budget austerity",
+      "fiscal austerity"
+    ],
+    "example": "Corporate austerity measures included a temporary freeze on non-essential travel.",
+    "exampleKo": "기업의 긴축 조치에는 비필수 출장에 대한 일시적 동결이 포함되었다.",
+    "quiz": {
+      "blankSentence": "During periods of ___, procurement teams prioritize essential maintenance contracts.",
+      "answer": "austerity",
+      "distractors": [
+        "autonomy",
+        "avarice",
+        "ballot"
+      ]
+    }
+  },
+  {
+    "id": 1592,
+    "word": "autonomy",
+    "pos": "n.",
+    "meaning": "자율성, 자치권",
+    "collocations": [
+      "operational autonomy",
+      "grant autonomy",
+      "greater autonomy"
+    ],
+    "example": "Local branch directors enjoy considerable autonomy over regional marketing campaigns.",
+    "exampleKo": "지역 지점장들은 지역 마케팅 캠페인에 대해 상당한 자율권을 누린다.",
+    "quiz": {
+      "blankSentence": "Creative teams perform best when given ___ to experiment with new formats.",
+      "answer": "autonomy",
+      "distractors": [
+        "bazaar",
+        "bequest",
+        "boycott"
+      ]
+    }
+  },
+  {
+    "id": 1593,
+    "word": "bequest",
+    "pos": "n.",
+    "meaning": "유증, 유산",
+    "collocations": [
+      "generous bequest",
+      "charitable bequest",
+      "receive a bequest"
+    ],
+    "example": "The university research center was funded through a generous bequest from an alumnus.",
+    "exampleKo": "그 대학 연구 센터는 동문의 후한 유증을 통해 자금을 지원받았다.",
+    "quiz": {
+      "blankSentence": "A corporate foundation manages every ___ designated for engineering scholarships.",
+      "answer": "bequest",
+      "distractors": [
+        "boycott",
+        "brevity",
+        "bureaucracy"
+      ]
+    }
+  },
+  {
+    "id": 1594,
+    "word": "boycott",
+    "pos": "n.",
+    "meaning": "불매 운동, 보이콧",
+    "collocations": [
+      "consumer boycott",
+      "call for a boycott",
+      "face a boycott"
+    ],
+    "example": "Environmental groups threatened a consumer boycott over excessive plastic packaging.",
+    "exampleKo": "환경 단체들은 과도한 플라스틱 포장에 대해 소비자 불매 운동을 벌이겠다고 위협했다.",
+    "quiz": {
+      "blankSentence": "The retailer revised its sourcing policy to avert an organized ___ of its stores.",
+      "answer": "boycott",
+      "distractors": [
+        "breach",
+        "brokerage",
+        "budget"
+      ]
+    }
+  },
+  {
+    "id": 1595,
+    "word": "brevity",
+    "pos": "n.",
+    "meaning": "간결함, 짧음",
+    "collocations": [
+      "for the sake of brevity",
+      "model of brevity",
+      "commendable brevity"
+    ],
+    "example": "For the sake of brevity, the executive summary omits raw regional survey tables.",
+    "exampleKo": "간결함을 위해 경영진 요약본에서는 원본 지역 설문조사 표를 생략했다.",
+    "quiz": {
+      "blankSentence": "Board members appreciated the ___ and clarity of the ten-minute financial briefing.",
+      "answer": "brevity",
+      "distractors": [
+        "bureaucracy",
+        "calamity",
+        "candor"
+      ]
+    }
+  },
+  {
+    "id": 1596,
+    "word": "bureaucracy",
+    "pos": "n.",
+    "meaning": "관료주의, 번잡한 행정 절차",
+    "collocations": [
+      "cut through bureaucracy",
+      "corporate bureaucracy",
+      "excessive bureaucracy"
+    ],
+    "example": "Streamlining approval workflows eliminated unnecessary corporate bureaucracy.",
+    "exampleKo": "승인 절차를 간소화함으로써 불필요한 사내 관료주의적 절차가 제거되었다.",
+    "quiz": {
+      "blankSentence": "Small vendors often struggle with the complex ___ of government tender filings.",
+      "answer": "bureaucracy",
+      "distractors": [
+        "candor",
+        "capacity",
+        "cartel"
+      ]
+    }
+  },
+  {
+    "id": 1597,
+    "word": "candor",
+    "pos": "n.",
+    "meaning": "솔직함, 정직함",
+    "collocations": [
+      "refreshing candor",
+      "speak with candor",
+      "admire candor"
+    ],
+    "example": "Shareholders appreciated the CEO's candor regarding supply-chain margin pressures.",
+    "exampleKo": "주주들은 공급망 마진 압박에 대한 CEO의 솔직함을 높이 평가했다.",
+    "quiz": {
+      "blankSentence": "Town-hall Q&A sessions foster open dialogue and ___ across management tiers.",
+      "answer": "candor",
+      "distractors": [
+        "cartel",
+        "catalyst",
+        "caveat"
+      ]
+    }
+  },
+  {
+    "id": 1598,
+    "word": "cartel",
+    "pos": "n.",
+    "meaning": "카르텔, 기업 연합(담합)",
+    "collocations": [
+      "price-fixing cartel",
+      "oil cartel",
+      "dismantle a cartel"
+    ],
+    "example": "Antitrust regulators imposed heavy fines after uncovering a shipping price cartel.",
+    "exampleKo": "반독점 규제 당국은 해운 운임 담합 카르텔을 적발한 후 막대한 벌금을 부과했다.",
+    "quiz": {
+      "blankSentence": "Competition laws prohibit rival manufacturers from forming a ___ to restrict output.",
+      "answer": "cartel",
+      "distractors": [
+        "catalyst",
+        "caveat",
+        "cessation"
+      ]
+    }
+  },
+  {
+    "id": 1599,
+    "word": "catalyst",
+    "pos": "n.",
+    "meaning": "촉매제, 기폭제",
+    "collocations": [
+      "act as a catalyst",
+      "catalyst for change",
+      "major catalyst"
+    ],
+    "example": "The new trade agreement served as a catalyst for cross-border logistics investment.",
+    "exampleKo": "새로운 무역 협정은 국경 간 물류 투자의 촉매제 역할을 했다.",
+    "quiz": {
+      "blankSentence": "Rising energy costs acted as a ___ for upgrading factory insulation systems.",
+      "answer": "catalyst",
+      "distractors": [
+        "caveat",
+        "cessation",
+        "clemency"
+      ]
+    }
+  },
+  {
+    "id": 1600,
+    "word": "caveat",
+    "pos": "n.",
+    "meaning": "경고, 단서 조항, 유의 사항",
+    "collocations": [
+      "important caveat",
+      "with the caveat that",
+      "add a caveat"
+    ],
+    "example": "Analysts projected ten percent growth, with the caveat that fuel prices stay stable.",
+    "exampleKo": "분석가들은 연료 가격이 안정적으로 유지된다는 단서 하에 10% 성장을 전망했다.",
+    "quiz": {
+      "blankSentence": "The preliminary forecast includes a ___ regarding potential currency fluctuations.",
+      "answer": "caveat",
+      "distractors": [
+        "cessation",
+        "clemency",
+        "coercion"
+      ]
+    }
+  }
+]

@@ -1,0 +1,4402 @@
+[
+{
+  "id": 1141,
+  "word": "appraise",
+  "pos": "v.",
+  "meaning": "평가하다, 감정하다",
+  "collocations": [
+    "appraise a property",
+    "appraise the value",
+    "appraise performance"
+  ],
+  "example": "An expert will appraise the property before the sale.",
+  "exampleKo": "전문가가 매매 전에 그 부동산을 감정할 것이다.",
+  "quiz": {
+    "blankSentence": "A licensed expert will ___ the value of the property before the sale.",
+    "answer": "appraise",
+    "distractors": [
+      "notify",
+      "instruct",
+      "reassure"
+    ]
+  }
+},
+{
+  "id": 1142,
+  "word": "associate",
+  "pos": "v./n.",
+  "meaning": "연관 짓다, 어울리다",
+  "collocations": [
+    "associate with",
+    "associate A with B",
+    "be associated with"
+  ],
+  "example": "Customers often associate the brand with quality.",
+  "exampleKo": "고객들은 흔히 그 브랜드를 품질과 연관 짓는다.",
+  "quiz": {
+    "blankSentence": "Many customers ___ the brand with high quality.",
+    "answer": "associate",
+    "distractors": [
+      "notify",
+      "instruct",
+      "educate"
+    ]
+  }
+},
+{
+  "id": 1143,
+  "word": "attribute",
+  "pos": "v./n.",
+  "meaning": "~의 탓으로 돌리다; 속성",
+  "collocations": [
+    "attribute to",
+    "attribute success to",
+    "key attribute"
+  ],
+  "example": "The firm attributes its growth to strong teamwork.",
+  "exampleKo": "그 회사는 성장의 공을 탄탄한 팀워크로 돌린다.",
+  "quiz": {
+    "blankSentence": "Analysts ___ the company's growth to its strong teamwork.",
+    "answer": "attribute",
+    "distractors": [
+      "appoint",
+      "assist",
+      "accompany"
+    ]
+  }
+},
+{
+  "id": 1144,
+  "word": "budget",
+  "pos": "v./n.",
+  "meaning": "예산을 세우다; 예산",
+  "collocations": [
+    "budget for",
+    "budget carefully",
+    "annual budget"
+  ],
+  "example": "The department must budget carefully for next year.",
+  "exampleKo": "그 부서는 내년을 위해 신중하게 예산을 짜야 한다.",
+  "quiz": {
+    "blankSentence": "The department must ___ carefully for next year's expenses.",
+    "answer": "budget",
+    "distractors": [
+      "notify",
+      "invite",
+      "demolish"
+    ]
+  }
+},
+{
+  "id": 1145,
+  "word": "calibrate",
+  "pos": "v.",
+  "meaning": "보정하다",
+  "collocations": [
+    "calibrate an instrument",
+    "calibrate equipment",
+    "calibrate settings"
+  ],
+  "example": "Technicians calibrate the machines every month.",
+  "exampleKo": "기술자들은 매달 기계를 보정한다.",
+  "quiz": {
+    "blankSentence": "Technicians must ___ the scales regularly to ensure accurate readings.",
+    "answer": "calibrate",
+    "distractors": [
+      "compensate",
+      "reimburse",
+      "invoice"
+    ]
+  }
+},
+{
+  "id": 1146,
+  "word": "capture",
+  "pos": "v./n.",
+  "meaning": "포착하다, 사로잡다",
+  "collocations": [
+    "capture attention",
+    "capture market share",
+    "capture data"
+  ],
+  "example": "The new ad helped capture the attention of young viewers.",
+  "exampleKo": "새 광고는 젊은 시청자의 관심을 사로잡는 데 도움이 되었다.",
+  "quiz": {
+    "blankSentence": "The new advertisement is designed to ___ the attention of young viewers.",
+    "answer": "capture",
+    "distractors": [
+      "assemble",
+      "deploy",
+      "renovate"
+    ]
+  }
+},
+{
+  "id": 1147,
+  "word": "charge",
+  "pos": "v./n.",
+  "meaning": "청구하다, 충전하다",
+  "collocations": [
+    "charge a fee",
+    "charge extra",
+    "free of charge"
+  ],
+  "example": "The hotel charges extra for late checkout.",
+  "exampleKo": "그 호텔은 늦은 체크아웃에 추가 요금을 받는다.",
+  "quiz": {
+    "blankSentence": "The company will ___ a small fee for late payments.",
+    "answer": "charge",
+    "distractors": [
+      "vacate",
+      "occupy",
+      "demolish"
+    ]
+  }
+},
+{
+  "id": 1148,
+  "word": "collect",
+  "pos": "v.",
+  "meaning": "수집하다, 징수하다",
+  "collocations": [
+    "collect data",
+    "collect payment",
+    "collect a package"
+  ],
+  "example": "The staff will collect the forms at the door.",
+  "exampleKo": "직원들이 문 앞에서 양식을 걷을 것이다.",
+  "quiz": {
+    "blankSentence": "Volunteers will ___ the survey forms at the exit.",
+    "answer": "collect",
+    "distractors": [
+      "expire",
+      "notify",
+      "instruct"
+    ]
+  }
+},
+{
+  "id": 1149,
+  "word": "summarize",
+  "pos": "v.",
+  "meaning": "요약하다",
+  "collocations": [
+    "summarize a report",
+    "summarize briefly",
+    "summarize the findings"
+  ],
+  "example": "Please summarize the main points of the meeting.",
+  "exampleKo": "회의의 주요 내용을 요약해 주십시오.",
+  "quiz": {
+    "blankSentence": "Please ___ the main points of the meeting in one paragraph.",
+    "answer": "summarize",
+    "distractors": [
+      "deposit",
+      "invest",
+      "deduct"
+    ]
+  }
+},
+{
+  "id": 1150,
+  "word": "compare",
+  "pos": "v.",
+  "meaning": "비교하다",
+  "collocations": [
+    "compare prices",
+    "compare A with B",
+    "compare notes"
+  ],
+  "example": "Customers often compare prices before buying.",
+  "exampleKo": "고객들은 구매 전에 가격을 자주 비교한다.",
+  "quiz": {
+    "blankSentence": "Customers like to ___ prices at several stores before they buy.",
+    "answer": "compare",
+    "distractors": [
+      "install",
+      "manufacture",
+      "ship"
+    ]
+  }
+},
+{
+  "id": 1151,
+  "word": "confer",
+  "pos": "v.",
+  "meaning": "상의하다, 수여하다",
+  "collocations": [
+    "confer with",
+    "confer a degree",
+    "confer about"
+  ],
+  "example": "The managers will confer with the lawyers about the contract.",
+  "exampleKo": "매니저들은 계약에 대해 변호사들과 상의할 것이다.",
+  "quiz": {
+    "blankSentence": "The managers need to ___ with their lawyers before signing.",
+    "answer": "confer",
+    "distractors": [
+      "equip",
+      "reassure",
+      "persuade"
+    ]
+  }
+},
+{
+  "id": 1152,
+  "word": "consent",
+  "pos": "v./n.",
+  "meaning": "동의하다",
+  "collocations": [
+    "consent to",
+    "written consent",
+    "give consent"
+  ],
+  "example": "Parents must consent to the trip in writing.",
+  "exampleKo": "학부모는 여행에 서면으로 동의해야 한다.",
+  "quiz": {
+    "blankSentence": "Employees must ___ to the new terms before they sign the contract.",
+    "answer": "consent",
+    "distractors": [
+      "appoint",
+      "assist",
+      "accompany"
+    ]
+  }
+},
+{
+  "id": 1153,
+  "word": "contain",
+  "pos": "v.",
+  "meaning": "포함하다",
+  "collocations": [
+    "contain information",
+    "contain errors",
+    "contain ingredients"
+  ],
+  "example": "The package contains instructions in three languages.",
+  "exampleKo": "그 포장에는 세 가지 언어로 된 설명서가 들어 있다.",
+  "quiz": {
+    "blankSentence": "The box should ___ all the parts listed in the manual.",
+    "answer": "contain",
+    "distractors": [
+      "remit",
+      "repay",
+      "subsidize"
+    ]
+  }
+},
+{
+  "id": 1154,
+  "word": "contrast",
+  "pos": "v./n.",
+  "meaning": "대조되다; 대비",
+  "collocations": [
+    "contrast with",
+    "in contrast",
+    "sharp contrast"
+  ],
+  "example": "The new design contrasts sharply with the old one.",
+  "exampleKo": "새 디자인은 옛 디자인과 뚜렷이 대조된다.",
+  "quiz": {
+    "blankSentence": "The bright logo will ___ sharply with the dark background.",
+    "answer": "contrast",
+    "distractors": [
+      "borrow",
+      "allocate",
+      "replenish"
+    ]
+  }
+},
+{
+  "id": 1155,
+  "word": "supply",
+  "pos": "v./n.",
+  "meaning": "공급하다; 공급",
+  "collocations": [
+    "supply goods",
+    "supply power",
+    "supply chain"
+  ],
+  "example": "The factory supplies parts to several carmakers.",
+  "exampleKo": "그 공장은 여러 자동차 제조사에 부품을 공급한다.",
+  "quiz": {
+    "blankSentence": "The factory will ___ parts to several carmakers.",
+    "answer": "supply",
+    "distractors": [
+      "invite",
+      "educate",
+      "commend"
+    ]
+  }
+},
+{
+  "id": 1156,
+  "word": "criticize",
+  "pos": "v.",
+  "meaning": "비판하다",
+  "collocations": [
+    "criticize a decision",
+    "publicly criticize",
+    "criticize harshly"
+  ],
+  "example": "Analysts criticized the company's pricing policy.",
+  "exampleKo": "분석가들은 회사의 가격 정책을 비판했다.",
+  "quiz": {
+    "blankSentence": "Some analysts ___ the company's new pricing policy as unfair and confusing.",
+    "answer": "criticize",
+    "distractors": [
+      "depart",
+      "hire",
+      "relocate"
+    ]
+  }
+},
+{
+  "id": 1157,
+  "word": "disable",
+  "pos": "v.",
+  "meaning": "비활성화하다",
+  "collocations": [
+    "disable a feature",
+    "disable an alarm",
+    "disable the system"
+  ],
+  "example": "Please disable the alarm before you enter.",
+  "exampleKo": "들어가기 전에 경보기를 꺼 주십시오.",
+  "quiz": {
+    "blankSentence": "Users can ___ the notification feature in the settings menu.",
+    "answer": "disable",
+    "distractors": [
+      "compensate",
+      "reimburse",
+      "invoice"
+    ]
+  }
+},
+{
+  "id": 1158,
+  "word": "discuss",
+  "pos": "v.",
+  "meaning": "논의하다",
+  "collocations": [
+    "discuss a plan",
+    "discuss with",
+    "discuss options"
+  ],
+  "example": "The team will discuss the budget on Monday.",
+  "exampleKo": "팀은 월요일에 예산을 논의할 것이다.",
+  "quiz": {
+    "blankSentence": "The board will ___ the budget proposal at Monday's meeting.",
+    "answer": "discuss",
+    "distractors": [
+      "collapse",
+      "renovate",
+      "notify"
+    ]
+  }
+},
+{
+  "id": 1159,
+  "word": "distract",
+  "pos": "v.",
+  "meaning": "주의를 흩뜨리다",
+  "collocations": [
+    "distract from",
+    "distract attention",
+    "easily distracted"
+  ],
+  "example": "Noise can distract workers from their tasks.",
+  "exampleKo": "소음은 근로자들이 일에 집중하지 못하게 할 수 있다.",
+  "quiz": {
+    "blankSentence": "Loud music can ___ employees from their work.",
+    "answer": "distract",
+    "distractors": [
+      "classify",
+      "submit",
+      "forward"
+    ]
+  }
+},
+{
+  "id": 1160,
+  "word": "supervise",
+  "pos": "v.",
+  "meaning": "감독하다",
+  "collocations": [
+    "supervise staff",
+    "supervise a project",
+    "closely supervise"
+  ],
+  "example": "She supervises a team of twelve engineers.",
+  "exampleKo": "그녀는 열두 명의 엔지니어로 이루어진 팀을 감독한다.",
+  "quiz": {
+    "blankSentence": "A senior manager will ___ the team of new engineers.",
+    "answer": "supervise",
+    "distractors": [
+      "deposit",
+      "invest",
+      "deduct"
+    ]
+  }
+},
+{
+  "id": 1161,
+  "word": "translate",
+  "pos": "v.",
+  "meaning": "번역하다",
+  "collocations": [
+    "translate a document",
+    "translate into",
+    "translate literally"
+  ],
+  "example": "The agency will translate the manual into Korean.",
+  "exampleKo": "그 대행사가 설명서를 한국어로 번역할 것이다.",
+  "quiz": {
+    "blankSentence": "The agency will ___ the user manual into Korean.",
+    "answer": "translate",
+    "distractors": [
+      "remit",
+      "repay",
+      "subsidize"
+    ]
+  }
+},
+{
+  "id": 1162,
+  "word": "export",
+  "pos": "v./n.",
+  "meaning": "수출하다; 수출",
+  "collocations": [
+    "export goods",
+    "export to",
+    "export products"
+  ],
+  "example": "The firm exports electronic parts to Europe.",
+  "exampleKo": "그 회사는 유럽에 전자 부품을 수출한다.",
+  "quiz": {
+    "blankSentence": "The firm plans to ___ its goods to overseas customers.",
+    "answer": "export",
+    "distractors": [
+      "renovate",
+      "vacate",
+      "occupy"
+    ]
+  }
+},
+{
+  "id": 1163,
+  "word": "file",
+  "pos": "v./n.",
+  "meaning": "제출하다, 정리하다; 파일",
+  "collocations": [
+    "file a complaint",
+    "file a report",
+    "file documents"
+  ],
+  "example": "Employees can file a complaint with the HR office.",
+  "exampleKo": "직원은 인사부에 불만을 접수할 수 있다.",
+  "quiz": {
+    "blankSentence": "Customers can ___ a complaint with the HR office.",
+    "answer": "file",
+    "distractors": [
+      "borrow",
+      "allocate",
+      "replenish"
+    ]
+  }
+},
+{
+  "id": 1164,
+  "word": "filter",
+  "pos": "v./n.",
+  "meaning": "걸러내다; 필터",
+  "collocations": [
+    "filter data",
+    "filter spam",
+    "filter out"
+  ],
+  "example": "The software can filter spam e-mails automatically.",
+  "exampleKo": "그 소프트웨어는 스팸 메일을 자동으로 걸러낼 수 있다.",
+  "quiz": {
+    "blankSentence": "The software will ___ spam e-mails before they reach employees.",
+    "answer": "filter",
+    "distractors": [
+      "demolish",
+      "notify",
+      "instruct"
+    ]
+  }
+},
+{
+  "id": 1165,
+  "word": "found",
+  "pos": "v.",
+  "meaning": "설립하다",
+  "collocations": [
+    "found a company",
+    "be founded",
+    "found in 1995"
+  ],
+  "example": "Two engineers founded the company in 1995.",
+  "exampleKo": "두 명의 엔지니어가 1995년에 그 회사를 설립했다.",
+  "quiz": {
+    "blankSentence": "Two friends plan to ___ a software company next year.",
+    "answer": "found",
+    "distractors": [
+      "install",
+      "manufacture",
+      "ship"
+    ]
+  }
+},
+{
+  "id": 1166,
+  "word": "fund",
+  "pos": "v./n.",
+  "meaning": "자금을 대다; 기금",
+  "collocations": [
+    "fund a project",
+    "fund research",
+    "raise funds"
+  ],
+  "example": "The government will fund the research project.",
+  "exampleKo": "정부가 그 연구 프로젝트에 자금을 댈 것이다.",
+  "quiz": {
+    "blankSentence": "A private foundation agreed to ___ the research project.",
+    "answer": "fund",
+    "distractors": [
+      "reassure",
+      "persuade",
+      "appoint"
+    ]
+  }
+},
+{
+  "id": 1167,
+  "word": "govern",
+  "pos": "v.",
+  "meaning": "통치하다, 관리하다",
+  "collocations": [
+    "govern a country",
+    "govern the use of",
+    "be governed by"
+  ],
+  "example": "Strict rules govern the use of company vehicles.",
+  "exampleKo": "엄격한 규칙이 회사 차량 사용을 규율한다.",
+  "quiz": {
+    "blankSentence": "A set of strict rules will ___ the use of company vehicles.",
+    "answer": "govern",
+    "distractors": [
+      "edit",
+      "compile",
+      "circulate"
+    ]
+  }
+},
+{
+  "id": 1168,
+  "word": "import",
+  "pos": "v./n.",
+  "meaning": "수입하다; 수입",
+  "collocations": [
+    "import goods",
+    "import from",
+    "import raw materials"
+  ],
+  "example": "The company imports raw materials from Brazil.",
+  "exampleKo": "그 회사는 브라질에서 원자재를 수입한다.",
+  "quiz": {
+    "blankSentence": "The firm plans to ___ raw materials from overseas.",
+    "answer": "import",
+    "distractors": [
+      "assist",
+      "accompany",
+      "invite"
+    ]
+  }
+},
+{
+  "id": 1169,
+  "word": "inform",
+  "pos": "v.",
+  "meaning": "알리다",
+  "collocations": [
+    "inform customers",
+    "inform of",
+    "keep informed"
+  ],
+  "example": "Please inform the manager of any changes.",
+  "exampleKo": "변경 사항은 매니저에게 알려 주십시오.",
+  "quiz": {
+    "blankSentence": "Please ___ customers of the price change by e-mail.",
+    "answer": "inform",
+    "distractors": [
+      "equip",
+      "deposit",
+      "invest"
+    ]
+  }
+},
+{
+  "id": 1170,
+  "word": "input",
+  "pos": "v./n.",
+  "meaning": "입력하다; 입력",
+  "collocations": [
+    "input data",
+    "input information",
+    "data input"
+  ],
+  "example": "Staff must input the sales data every evening.",
+  "exampleKo": "직원들은 매일 저녁 판매 데이터를 입력해야 한다.",
+  "quiz": {
+    "blankSentence": "Clerks must ___ the sales data into the system every day.",
+    "answer": "input",
+    "distractors": [
+      "educate",
+      "commend",
+      "hire"
+    ]
+  }
+},
+{
+  "id": 1171,
+  "word": "invent",
+  "pos": "v.",
+  "meaning": "발명하다",
+  "collocations": [
+    "invent a device",
+    "invent a method",
+    "invent a product"
+  ],
+  "example": "The engineer invented a faster way to process orders.",
+  "exampleKo": "그 엔지니어는 주문을 더 빨리 처리하는 방법을 고안했다.",
+  "quiz": {
+    "blankSentence": "The team hopes to ___ a faster way to process orders.",
+    "answer": "invent",
+    "distractors": [
+      "compensate",
+      "reimburse",
+      "invoice"
+    ]
+  }
+},
+{
+  "id": 1172,
+  "word": "investigate",
+  "pos": "v.",
+  "meaning": "조사하다",
+  "collocations": [
+    "investigate a complaint",
+    "investigate the cause",
+    "investigate thoroughly"
+  ],
+  "example": "Officials will investigate the cause of the accident.",
+  "exampleKo": "관계자들이 사고 원인을 조사할 것이다.",
+  "quiz": {
+    "blankSentence": "Officials will ___ the cause of the accident.",
+    "answer": "investigate",
+    "distractors": [
+      "relocate",
+      "assemble",
+      "deploy"
+    ]
+  }
+},
+{
+  "id": 1173,
+  "word": "label",
+  "pos": "v./n.",
+  "meaning": "표시를 붙이다; 라벨",
+  "collocations": [
+    "label a product",
+    "clearly labeled",
+    "price label"
+  ],
+  "example": "Please label each box with the delivery date.",
+  "exampleKo": "각 상자에 배송 날짜를 표시해 주십시오.",
+  "quiz": {
+    "blankSentence": "Please ___ each package with the delivery date.",
+    "answer": "label",
+    "distractors": [
+      "deduct",
+      "remit",
+      "repay"
+    ]
+  }
+},
+{
+  "id": 1174,
+  "word": "lend",
+  "pos": "v.",
+  "meaning": "빌려주다",
+  "collocations": [
+    "lend money",
+    "lend support",
+    "lend a hand"
+  ],
+  "example": "The bank agreed to lend money to small businesses.",
+  "exampleKo": "은행은 소규모 업체에 돈을 빌려주기로 했다.",
+  "quiz": {
+    "blankSentence": "The bank agreed to ___ money to small businesses.",
+    "answer": "lend",
+    "distractors": [
+      "renovate",
+      "vacate",
+      "occupy"
+    ]
+  }
+},
+{
+  "id": 1175,
+  "word": "link",
+  "pos": "v./n.",
+  "meaning": "연결하다; 연결",
+  "collocations": [
+    "link to",
+    "link A with B",
+    "web link"
+  ],
+  "example": "The website links to several partner companies.",
+  "exampleKo": "그 웹사이트는 여러 협력 업체에 연결되어 있다.",
+  "quiz": {
+    "blankSentence": "The new software will ___ the database to the company website.",
+    "answer": "link",
+    "distractors": [
+      "demolish",
+      "notify",
+      "instruct"
+    ]
+  }
+},
+{
+  "id": 1176,
+  "word": "log",
+  "pos": "v./n.",
+  "meaning": "기록하다; 기록",
+  "collocations": [
+    "log in",
+    "log data",
+    "keep a log"
+  ],
+  "example": "Staff must log every call in the system.",
+  "exampleKo": "직원은 모든 통화를 시스템에 기록해야 한다.",
+  "quiz": {
+    "blankSentence": "Staff must ___ every customer call in the system.",
+    "answer": "log",
+    "distractors": [
+      "subsidize",
+      "reassure",
+      "persuade"
+    ]
+  }
+},
+{
+  "id": 1177,
+  "word": "mark",
+  "pos": "v./n.",
+  "meaning": "표시하다; 표시",
+  "collocations": [
+    "mark a date",
+    "mark clearly",
+    "mark down"
+  ],
+  "example": "Please mark the box clearly with a red pen.",
+  "exampleKo": "상자에 빨간 펜으로 분명히 표시해 주십시오.",
+  "quiz": {
+    "blankSentence": "Please ___ the box clearly with a red pen.",
+    "answer": "mark",
+    "distractors": [
+      "appoint",
+      "assist",
+      "accompany"
+    ]
+  }
+},
+{
+  "id": 1178,
+  "word": "measure",
+  "pos": "v./n.",
+  "meaning": "측정하다; 조치",
+  "collocations": [
+    "measure the size",
+    "measure performance",
+    "safety measure"
+  ],
+  "example": "The tool can measure the length of the room.",
+  "exampleKo": "그 도구는 방의 길이를 잴 수 있다.",
+  "quiz": {
+    "blankSentence": "The tool can ___ the length of the room in seconds.",
+    "answer": "measure",
+    "distractors": [
+      "disclose",
+      "forward",
+      "attach"
+    ]
+  }
+},
+{
+  "id": 1179,
+  "word": "minimize",
+  "pos": "v.",
+  "meaning": "최소화하다",
+  "collocations": [
+    "minimize risk",
+    "minimize costs",
+    "minimize delays"
+  ],
+  "example": "We must minimize the risk of data loss.",
+  "exampleKo": "우리는 데이터 손실 위험을 최소화해야 한다.",
+  "quiz": {
+    "blankSentence": "We must take steps to ___ the risk of data loss.",
+    "answer": "minimize",
+    "distractors": [
+      "borrow",
+      "allocate",
+      "replenish"
+    ]
+  }
+},
+{
+  "id": 1180,
+  "word": "mount",
+  "pos": "v.",
+  "meaning": "설치하다, 올라가다",
+  "collocations": [
+    "mount a camera",
+    "mount a campaign",
+    "mount on the wall"
+  ],
+  "example": "Technicians will mount the camera on the wall.",
+  "exampleKo": "기술자들이 벽에 카메라를 설치할 것이다.",
+  "quiz": {
+    "blankSentence": "Technicians will ___ the camera on the wall.",
+    "answer": "mount",
+    "distractors": [
+      "interpret",
+      "draft",
+      "cite"
+    ]
+  }
+},
+{
+  "id": 1181,
+  "word": "narrow",
+  "pos": "v./adj.",
+  "meaning": "좁히다; 좁은",
+  "collocations": [
+    "narrow down",
+    "narrow the gap",
+    "narrow the search"
+  ],
+  "example": "The committee narrowed the search to three candidates.",
+  "exampleKo": "위원회는 후보를 세 명으로 좁혔다.",
+  "quiz": {
+    "blankSentence": "The committee hopes to ___ the search to three candidates.",
+    "answer": "narrow",
+    "distractors": [
+      "install",
+      "manufacture",
+      "ship"
+    ]
+  }
+},
+{
+  "id": 1182,
+  "word": "patent",
+  "pos": "v./n.",
+  "meaning": "특허를 받다; 특허",
+  "collocations": [
+    "patent an invention",
+    "apply for a patent",
+    "patent a design"
+  ],
+  "example": "The firm patented its new invention last year.",
+  "exampleKo": "그 회사는 작년에 새 발명품의 특허를 받았다.",
+  "quiz": {
+    "blankSentence": "The company plans to ___ its new invention.",
+    "answer": "patent",
+    "distractors": [
+      "invite",
+      "educate",
+      "commend"
+    ]
+  }
+},
+{
+  "id": 1183,
+  "word": "penalize",
+  "pos": "v.",
+  "meaning": "처벌하다, 불이익을 주다",
+  "collocations": [
+    "penalize customers",
+    "penalize late payments",
+    "be penalized for"
+  ],
+  "example": "The firm will penalize customers who pay late.",
+  "exampleKo": "그 회사는 늦게 내는 고객에게 불이익을 줄 것이다.",
+  "quiz": {
+    "blankSentence": "The firm will ___ customers who pay late.",
+    "answer": "penalize",
+    "distractors": [
+      "submit",
+      "edit",
+      "ship"
+    ]
+  }
+},
+{
+  "id": 1184,
+  "word": "precede",
+  "pos": "v.",
+  "meaning": "앞서다, 선행하다",
+  "collocations": [
+    "precede the meeting",
+    "precede by",
+    "precede the launch"
+  ],
+  "example": "A short briefing will precede the main meeting.",
+  "exampleKo": "짧은 브리핑이 본 회의에 앞서 진행될 것이다.",
+  "quiz": {
+    "blankSentence": "A short briefing will ___ the main meeting.",
+    "answer": "precede",
+    "distractors": [
+      "hire",
+      "compensate",
+      "reimburse"
+    ]
+  }
+},
+{
+  "id": 1185,
+  "word": "preclude",
+  "pos": "v.",
+  "meaning": "막다, 배제하다",
+  "collocations": [
+    "preclude the possibility",
+    "preclude delays",
+    "preclude any doubt"
+  ],
+  "example": "The contract precludes any further delays.",
+  "exampleKo": "그 계약은 추가 지연을 막는다.",
+  "quiz": {
+    "blankSentence": "Clear rules will ___ any further delays.",
+    "answer": "preclude",
+    "distractors": [
+      "equip",
+      "relocate",
+      "assemble"
+    ]
+  }
+},
+{
+  "id": 1186,
+  "word": "preside",
+  "pos": "v.",
+  "meaning": "주재하다",
+  "collocations": [
+    "preside over",
+    "preside at",
+    "preside over a meeting"
+  ],
+  "example": "The chairperson will preside over the annual meeting.",
+  "exampleKo": "의장이 연례 회의를 주재할 것이다.",
+  "quiz": {
+    "blankSentence": "The chairperson will ___ over the annual meeting.",
+    "answer": "preside",
+    "distractors": [
+      "deploy",
+      "invoice",
+      "deposit"
+    ]
+  }
+},
+{
+  "id": 1187,
+  "word": "regulate",
+  "pos": "v.",
+  "meaning": "규제하다",
+  "collocations": [
+    "regulate prices",
+    "regulate the use of",
+    "strictly regulated"
+  ],
+  "example": "The agency regulates the use of chemicals in food.",
+  "exampleKo": "그 기관은 식품 내 화학 물질 사용을 규제한다.",
+  "quiz": {
+    "blankSentence": "The agency will ___ the use of chemicals in food.",
+    "answer": "regulate",
+    "distractors": [
+      "invest",
+      "deduct",
+      "remit"
+    ]
+  }
+},
+{
+  "id": 1188,
+  "word": "reject",
+  "pos": "v.",
+  "meaning": "거절하다",
+  "collocations": [
+    "reject an offer",
+    "reject a proposal",
+    "reject an application"
+  ],
+  "example": "The board rejected the offer from the competitor.",
+  "exampleKo": "이사회는 경쟁사의 제안을 거절했다.",
+  "quiz": {
+    "blankSentence": "The board decided to ___ the offer from the competitor.",
+    "answer": "reject",
+    "distractors": [
+      "renovate",
+      "vacate",
+      "occupy"
+    ]
+  }
+},
+{
+  "id": 1189,
+  "word": "relieve",
+  "pos": "v.",
+  "meaning": "덜어 주다, 완화하다",
+  "collocations": [
+    "relieve pressure",
+    "relieve stress",
+    "relieve congestion"
+  ],
+  "example": "The new policy will relieve pressure on staff.",
+  "exampleKo": "새 방침은 직원들의 부담을 덜어 줄 것이다.",
+  "quiz": {
+    "blankSentence": "The new policy will help ___ pressure on staff.",
+    "answer": "relieve",
+    "distractors": [
+      "edit",
+      "compile",
+      "circulate"
+    ]
+  }
+},
+{
+  "id": 1190,
+  "word": "renew",
+  "pos": "v.",
+  "meaning": "갱신하다",
+  "collocations": [
+    "renew a contract",
+    "renew a membership",
+    "renew a license"
+  ],
+  "example": "You can renew your membership online.",
+  "exampleKo": "온라인으로 회원 자격을 갱신할 수 있다.",
+  "quiz": {
+    "blankSentence": "You can ___ your membership online before it expires.",
+    "answer": "renew",
+    "distractors": [
+      "demolish",
+      "install",
+      "manufacture"
+    ]
+  }
+},
+{
+  "id": 1191,
+  "word": "repair",
+  "pos": "v./n.",
+  "meaning": "수리하다; 수리",
+  "collocations": [
+    "repair a machine",
+    "repair damage",
+    "under repair"
+  ],
+  "example": "Technicians will repair the broken machine today.",
+  "exampleKo": "기술자들이 오늘 고장 난 기계를 수리할 것이다.",
+  "quiz": {
+    "blankSentence": "Technicians will ___ the broken machine today.",
+    "answer": "repair",
+    "distractors": [
+      "deposit",
+      "subsidize",
+      "notify"
+    ]
+  }
+},
+{
+  "id": 1192,
+  "word": "reserve",
+  "pos": "v./n.",
+  "meaning": "예약하다; 비축",
+  "collocations": [
+    "reserve a table",
+    "reserve a room",
+    "in reserve"
+  ],
+  "example": "Please reserve a table for six people.",
+  "exampleKo": "여섯 명이 앉을 테이블을 예약해 주십시오.",
+  "quiz": {
+    "blankSentence": "Please ___ a table for six people at seven o'clock.",
+    "answer": "reserve",
+    "distractors": [
+      "disclose",
+      "forward",
+      "attach"
+    ]
+  }
+},
+{
+  "id": 1193,
+  "word": "resign",
+  "pos": "v.",
+  "meaning": "사임하다",
+  "collocations": [
+    "resign from",
+    "resign as",
+    "resign from a position"
+  ],
+  "example": "The director decided to resign from his position.",
+  "exampleKo": "이사는 자리에서 물러나기로 했다.",
+  "quiz": {
+    "blankSentence": "The director decided to ___ from his position.",
+    "answer": "resign",
+    "distractors": [
+      "borrow",
+      "allocate",
+      "replenish"
+    ]
+  }
+},
+{
+  "id": 1194,
+  "word": "reveal",
+  "pos": "v.",
+  "meaning": "드러내다, 밝히다",
+  "collocations": [
+    "reveal the results",
+    "reveal details",
+    "reveal a secret"
+  ],
+  "example": "The company will reveal the results next week.",
+  "exampleKo": "회사는 다음 주에 결과를 공개할 것이다.",
+  "quiz": {
+    "blankSentence": "The company will ___ the results next week.",
+    "answer": "reveal",
+    "distractors": [
+      "ship",
+      "equip",
+      "instruct"
+    ]
+  }
+},
+{
+  "id": 1195,
+  "word": "screen",
+  "pos": "v./n.",
+  "meaning": "심사하다, 걸러내다; 화면",
+  "collocations": [
+    "screen applicants",
+    "screen calls",
+    "screen carefully"
+  ],
+  "example": "The firm screens all job applicants carefully.",
+  "exampleKo": "그 회사는 모든 입사 지원자를 신중하게 심사한다.",
+  "quiz": {
+    "blankSentence": "The firm will ___ all job applicants carefully.",
+    "answer": "screen",
+    "distractors": [
+      "deposit",
+      "invest",
+      "deduct"
+    ]
+  }
+},
+{
+  "id": 1196,
+  "word": "shorten",
+  "pos": "v.",
+  "meaning": "줄이다, 단축하다",
+  "collocations": [
+    "shorten the time",
+    "shorten a report",
+    "shorten the process"
+  ],
+  "example": "The new system will shorten the delivery time.",
+  "exampleKo": "새 시스템은 배송 시간을 단축할 것이다.",
+  "quiz": {
+    "blankSentence": "The new system will ___ the delivery time by two days.",
+    "answer": "shorten",
+    "distractors": [
+      "reassure",
+      "persuade",
+      "appoint"
+    ]
+  }
+},
+{
+  "id": 1197,
+  "word": "simplify",
+  "pos": "v.",
+  "meaning": "단순화하다",
+  "collocations": [
+    "simplify a process",
+    "simplify the procedure",
+    "simplify the form"
+  ],
+  "example": "The firm wants to simplify the application process.",
+  "exampleKo": "그 회사는 신청 절차를 단순화하려고 한다.",
+  "quiz": {
+    "blankSentence": "The firm wants to ___ the application process.",
+    "answer": "simplify",
+    "distractors": [
+      "assist",
+      "accompany",
+      "invite"
+    ]
+  }
+},
+{
+  "id": 1198,
+  "word": "specify",
+  "pos": "v.",
+  "meaning": "명시하다",
+  "collocations": [
+    "specify the date",
+    "specify the terms",
+    "clearly specify"
+  ],
+  "example": "Please specify the delivery date in the contract.",
+  "exampleKo": "계약서에 배송 날짜를 명시해 주십시오.",
+  "quiz": {
+    "blankSentence": "Please ___ the delivery date in the contract.",
+    "answer": "specify",
+    "distractors": [
+      "educate",
+      "commend",
+      "hire"
+    ]
+  }
+},
+{
+  "id": 1199,
+  "word": "speculate",
+  "pos": "v.",
+  "meaning": "추측하다",
+  "collocations": [
+    "speculate about",
+    "speculate on",
+    "speculate that"
+  ],
+  "example": "Analysts speculate about the future of the merger.",
+  "exampleKo": "분석가들은 합병의 향방에 대해 추측한다.",
+  "quiz": {
+    "blankSentence": "Experts continue to ___ about future prices.",
+    "answer": "speculate",
+    "distractors": [
+      "relocate",
+      "assemble",
+      "deploy"
+    ]
+  }
+},
+{
+  "id": 1200,
+  "word": "stock",
+  "pos": "v./n.",
+  "meaning": "(상품을) 갖추다; 재고",
+  "collocations": [
+    "stock the shelves",
+    "in stock",
+    "stock up"
+  ],
+  "example": "The store stocks fresh fruit every morning.",
+  "exampleKo": "그 가게는 매일 아침 신선한 과일을 갖춰 놓는다.",
+  "quiz": {
+    "blankSentence": "Workers ___ the shelves with fresh fruit every morning.",
+    "answer": "stock",
+    "distractors": [
+      "interpret",
+      "draft",
+      "cite"
+    ]
+  }
+},
+{
+  "id": 1201,
+  "word": "accidental",
+  "pos": "adj.",
+  "meaning": "우연한, 사고로 인한",
+  "collocations": [
+    "accidental damage",
+    "accidental discovery",
+    "accidental error"
+  ],
+  "example": "The damage was accidental, not intentional.",
+  "exampleKo": "그 손상은 의도적이 아니라 우발적이었다.",
+  "quiz": {
+    "blankSentence": "The investigation showed that the damage was ___ rather than intentional.",
+    "answer": "accidental",
+    "distractors": [
+      "diligent",
+      "competent",
+      "proficient"
+    ]
+  }
+},
+{
+  "id": 1202,
+  "word": "advanced",
+  "pos": "adj.",
+  "meaning": "고급의, 진보한",
+  "collocations": [
+    "advanced technology",
+    "advanced training",
+    "advanced level"
+  ],
+  "example": "The firm uses advanced technology to track shipments.",
+  "exampleKo": "그 회사는 첨단 기술로 배송을 추적한다.",
+  "quiz": {
+    "blankSentence": "The company uses ___ technology to track shipments.",
+    "answer": "advanced",
+    "distractors": [
+      "reluctant",
+      "eager",
+      "hesitant"
+    ]
+  }
+},
+{
+  "id": 1203,
+  "word": "basic",
+  "pos": "adj.",
+  "meaning": "기본적인",
+  "collocations": [
+    "basic training",
+    "basic skills",
+    "basic needs"
+  ],
+  "example": "New staff receive basic training in their first week.",
+  "exampleKo": "신입 직원은 첫 주에 기본 교육을 받는다.",
+  "quiz": {
+    "blankSentence": "Employees receive ___ training during their first week.",
+    "answer": "basic",
+    "distractors": [
+      "grateful",
+      "eligible",
+      "seasoned"
+    ]
+  }
+},
+{
+  "id": 1204,
+  "word": "brief",
+  "pos": "adj.",
+  "meaning": "짧은, 간단한",
+  "collocations": [
+    "brief meeting",
+    "brief summary",
+    "brief statement"
+  ],
+  "example": "The manager gave a brief presentation.",
+  "exampleKo": "매니저는 간단한 발표를 했다.",
+  "quiz": {
+    "blankSentence": "The manager gave a ___ presentation about the new policy.",
+    "answer": "brief",
+    "distractors": [
+      "skeptical",
+      "durable",
+      "fragile"
+    ]
+  }
+},
+{
+  "id": 1205,
+  "word": "comfortable",
+  "pos": "adj.",
+  "meaning": "편안한",
+  "collocations": [
+    "comfortable seat",
+    "comfortable room",
+    "comfortable temperature"
+  ],
+  "example": "The hotel offers comfortable rooms at reasonable prices.",
+  "exampleKo": "그 호텔은 합리적인 가격에 편안한 객실을 제공한다.",
+  "quiz": {
+    "blankSentence": "The hotel offers ___ rooms at reasonable prices.",
+    "answer": "comfortable",
+    "distractors": [
+      "punctual",
+      "candid",
+      "prolonged"
+    ]
+  }
+},
+{
+  "id": 1206,
+  "word": "compact",
+  "pos": "adj.",
+  "meaning": "작고 간편한",
+  "collocations": [
+    "compact design",
+    "compact size",
+    "compact car"
+  ],
+  "example": "The new camera is compact enough to fit in a pocket.",
+  "exampleKo": "새 카메라는 주머니에 들어갈 만큼 작다.",
+  "quiz": {
+    "blankSentence": "The new camera is ___ enough to fit in a pocket.",
+    "answer": "compact",
+    "distractors": [
+      "consecutive",
+      "overdue",
+      "fiscal"
+    ]
+  }
+},
+{
+  "id": 1207,
+  "word": "complicated",
+  "pos": "adj.",
+  "meaning": "복잡한",
+  "collocations": [
+    "complicated process",
+    "complicated rules",
+    "too complicated"
+  ],
+  "example": "The tax forms are too complicated for most small businesses.",
+  "exampleKo": "세금 양식은 대부분의 소규모 기업에게 너무 복잡하다.",
+  "quiz": {
+    "blankSentence": "The tax forms are too ___ for most small businesses.",
+    "answer": "complicated",
+    "distractors": [
+      "fragile",
+      "perishable",
+      "prolonged"
+    ]
+  }
+},
+{
+  "id": 1208,
+  "word": "confident",
+  "pos": "adj.",
+  "meaning": "자신 있는",
+  "collocations": [
+    "confident that",
+    "feel confident",
+    "confident about"
+  ],
+  "example": "The sales team is confident that it will meet the target.",
+  "exampleKo": "영업팀은 목표를 달성할 것이라고 자신한다.",
+  "quiz": {
+    "blankSentence": "The sales team is ___ that it will meet the target.",
+    "answer": "confident",
+    "distractors": [
+      "ample",
+      "negligible",
+      "insufficient"
+    ]
+  }
+},
+{
+  "id": 1209,
+  "word": "critical",
+  "pos": "adj.",
+  "meaning": "중대한, 비판적인",
+  "collocations": [
+    "critical role",
+    "critical to",
+    "critical decision"
+  ],
+  "example": "Accurate data is critical to the success of the project.",
+  "exampleKo": "정확한 데이터는 프로젝트 성공에 매우 중요하다.",
+  "quiz": {
+    "blankSentence": "Accurate data is ___ to the success of the project.",
+    "answer": "critical",
+    "distractors": [
+      "fragile",
+      "perishable",
+      "defective"
+    ]
+  }
+},
+{
+  "id": 1210,
+  "word": "dependable",
+  "pos": "adj.",
+  "meaning": "믿을 수 있는",
+  "collocations": [
+    "dependable supplier",
+    "dependable service",
+    "dependable staff"
+  ],
+  "example": "We need a dependable supplier who delivers on schedule.",
+  "exampleKo": "우리는 일정대로 납품하는 믿을 만한 공급업체가 필요하다.",
+  "quiz": {
+    "blankSentence": "We need a ___ supplier who delivers on schedule.",
+    "answer": "dependable",
+    "distractors": [
+      "disposable",
+      "faulty",
+      "confidential"
+    ]
+  }
+},
+{
+  "id": 1211,
+  "word": "direct",
+  "pos": "adj./v.",
+  "meaning": "직접적인; 지시하다",
+  "collocations": [
+    "direct flight",
+    "direct contact",
+    "direct access"
+  ],
+  "example": "Customers can book a direct flight to Tokyo.",
+  "exampleKo": "고객은 도쿄행 직항편을 예약할 수 있다.",
+  "quiz": {
+    "blankSentence": "Customers can book a ___ flight to Tokyo from this airport.",
+    "answer": "direct",
+    "distractors": [
+      "scarce",
+      "marginal",
+      "versatile"
+    ]
+  }
+},
+{
+  "id": 1212,
+  "word": "early",
+  "pos": "adj.",
+  "meaning": "이른, 초기의",
+  "collocations": [
+    "early stages",
+    "early morning",
+    "early payment"
+  ],
+  "example": "The early stages of the project went smoothly.",
+  "exampleKo": "프로젝트의 초기 단계는 순조롭게 진행되었다.",
+  "quiz": {
+    "blankSentence": "The ___ stages of the project were completed on schedule.",
+    "answer": "early",
+    "distractors": [
+      "affordable",
+      "durable",
+      "fragile"
+    ]
+  }
+},
+{
+  "id": 1213,
+  "word": "educational",
+  "pos": "adj.",
+  "meaning": "교육적인",
+  "collocations": [
+    "educational program",
+    "educational materials",
+    "educational purposes"
+  ],
+  "example": "The museum offers educational programs for school groups.",
+  "exampleKo": "그 박물관은 학생 단체를 위한 교육 프로그램을 제공한다.",
+  "quiz": {
+    "blankSentence": "The museum offers ___ programs for school groups.",
+    "answer": "educational",
+    "distractors": [
+      "diligent",
+      "competent",
+      "proficient"
+    ]
+  }
+},
+{
+  "id": 1214,
+  "word": "enthusiastic",
+  "pos": "adj.",
+  "meaning": "열광적인",
+  "collocations": [
+    "enthusiastic response",
+    "enthusiastic support",
+    "enthusiastic about"
+  ],
+  "example": "Customers gave enthusiastic feedback about the new design.",
+  "exampleKo": "고객들은 새 디자인에 열광적인 의견을 남겼다.",
+  "quiz": {
+    "blankSentence": "Customers gave ___ feedback about the new design.",
+    "answer": "enthusiastic",
+    "distractors": [
+      "vacant",
+      "durable",
+      "fragile"
+    ]
+  }
+},
+{
+  "id": 1215,
+  "word": "equal",
+  "pos": "adj.",
+  "meaning": "동등한",
+  "collocations": [
+    "equal opportunity",
+    "equal access",
+    "equal pay"
+  ],
+  "example": "All employees have equal access to the training programs.",
+  "exampleKo": "모든 직원은 교육 프로그램에 동등하게 접근할 수 있다.",
+  "quiz": {
+    "blankSentence": "All employees have ___ access to the training programs.",
+    "answer": "equal",
+    "distractors": [
+      "reluctant",
+      "eager",
+      "hesitant"
+    ]
+  }
+},
+{
+  "id": 1216,
+  "word": "expected",
+  "pos": "adj.",
+  "meaning": "예상되는",
+  "collocations": [
+    "expected delivery date",
+    "expected results",
+    "as expected"
+  ],
+  "example": "The expected delivery date is next Friday.",
+  "exampleKo": "예상 배송일은 다음 주 금요일이다.",
+  "quiz": {
+    "blankSentence": "The ___ delivery date is next Friday.",
+    "answer": "expected",
+    "distractors": [
+      "grateful",
+      "eligible",
+      "seasoned"
+    ]
+  }
+},
+{
+  "id": 1217,
+  "word": "expensive",
+  "pos": "adj.",
+  "meaning": "비싼",
+  "collocations": [
+    "expensive equipment",
+    "too expensive",
+    "expensive repairs"
+  ],
+  "example": "The expensive equipment was not covered by insurance.",
+  "exampleKo": "그 고가 장비는 보험 적용을 받지 못했다.",
+  "quiz": {
+    "blankSentence": "The ___ equipment was not covered by insurance.",
+    "answer": "expensive",
+    "distractors": [
+      "anonymous",
+      "fluent",
+      "skeptical"
+    ]
+  }
+},
+{
+  "id": 1218,
+  "word": "financial",
+  "pos": "adj.",
+  "meaning": "재정의",
+  "collocations": [
+    "financial report",
+    "financial support",
+    "financial crisis"
+  ],
+  "example": "The company released its financial report for the third quarter.",
+  "exampleKo": "그 회사는 3분기 재무 보고서를 발표했다.",
+  "quiz": {
+    "blankSentence": "The company released its ___ report for the third quarter.",
+    "answer": "financial",
+    "distractors": [
+      "perishable",
+      "defective",
+      "disposable"
+    ]
+  }
+},
+{
+  "id": 1219,
+  "word": "firm",
+  "pos": "adj./n.",
+  "meaning": "단호한, 확고한; 회사",
+  "collocations": [
+    "firm decision",
+    "firm stand",
+    "firm offer"
+  ],
+  "example": "The company took a firm stand against corruption.",
+  "exampleKo": "그 회사는 부패에 대해 단호한 입장을 취했다.",
+  "quiz": {
+    "blankSentence": "The company took a ___ stand against corruption.",
+    "answer": "firm",
+    "distractors": [
+      "consecutive",
+      "perishable",
+      "disposable"
+    ]
+  }
+},
+{
+  "id": 1220,
+  "word": "fixed",
+  "pos": "adj.",
+  "meaning": "고정된",
+  "collocations": [
+    "fixed price",
+    "fixed rate",
+    "fixed schedule"
+  ],
+  "example": "The restaurant offers a fixed price for the lunch set.",
+  "exampleKo": "그 식당은 점심 세트를 정가로 제공한다.",
+  "quiz": {
+    "blankSentence": "The restaurant offers a ___ price for the lunch set.",
+    "answer": "fixed",
+    "distractors": [
+      "vacant",
+      "versatile",
+      "diligent"
+    ]
+  }
+},
+{
+  "id": 1221,
+  "word": "friendly",
+  "pos": "adj.",
+  "meaning": "친절한",
+  "collocations": [
+    "friendly staff",
+    "friendly service",
+    "friendly atmosphere"
+  ],
+  "example": "The hotel is known for its friendly staff.",
+  "exampleKo": "그 호텔은 친절한 직원들로 유명하다.",
+  "quiz": {
+    "blankSentence": "The hotel is known for its ___ staff.",
+    "answer": "friendly",
+    "distractors": [
+      "fiscal",
+      "perishable",
+      "prolonged"
+    ]
+  }
+},
+{
+  "id": 1222,
+  "word": "global",
+  "pos": "adj.",
+  "meaning": "세계적인",
+  "collocations": [
+    "global market",
+    "global economy",
+    "global brand"
+  ],
+  "example": "The firm plans to expand into the global market.",
+  "exampleKo": "그 회사는 세계 시장으로 확장할 계획이다.",
+  "quiz": {
+    "blankSentence": "The firm plans to expand into the ___ market next year.",
+    "answer": "global",
+    "distractors": [
+      "punctual",
+      "candid",
+      "confidential"
+    ]
+  }
+},
+{
+  "id": 1223,
+  "word": "helpful",
+  "pos": "adj.",
+  "meaning": "도움이 되는",
+  "collocations": [
+    "helpful advice",
+    "helpful staff",
+    "very helpful"
+  ],
+  "example": "The staff were very helpful when we asked for directions.",
+  "exampleKo": "직원들은 우리가 길을 묻자 매우 친절하게 도와주었다.",
+  "quiz": {
+    "blankSentence": "The staff were very ___ when we asked for directions.",
+    "answer": "helpful",
+    "distractors": [
+      "supplementary",
+      "substantial",
+      "considerable"
+    ]
+  }
+},
+{
+  "id": 1224,
+  "word": "honest",
+  "pos": "adj.",
+  "meaning": "정직한",
+  "collocations": [
+    "honest answer",
+    "honest opinion",
+    "honest mistake"
+  ],
+  "example": "She gave honest answers to every question.",
+  "exampleKo": "그녀는 모든 질문에 솔직하게 답했다.",
+  "quiz": {
+    "blankSentence": "She gave ___ answers to every question.",
+    "answer": "honest",
+    "distractors": [
+      "consecutive",
+      "durable",
+      "fragile"
+    ]
+  }
+},
+{
+  "id": 1225,
+  "word": "illegal",
+  "pos": "adj.",
+  "meaning": "불법의",
+  "collocations": [
+    "illegal activity",
+    "illegal copy",
+    "illegal to"
+  ],
+  "example": "It is illegal to copy the software without permission.",
+  "exampleKo": "허락 없이 소프트웨어를 복제하는 것은 불법이다.",
+  "quiz": {
+    "blankSentence": "It is ___ to copy the software without permission.",
+    "answer": "illegal",
+    "distractors": [
+      "competent",
+      "proficient",
+      "reluctant"
+    ]
+  }
+},
+{
+  "id": 1226,
+  "word": "impressive",
+  "pos": "adj.",
+  "meaning": "인상적인",
+  "collocations": [
+    "impressive results",
+    "impressive record",
+    "impressive growth"
+  ],
+  "example": "The firm reported impressive results this quarter.",
+  "exampleKo": "그 회사는 이번 분기에 인상적인 실적을 보고했다.",
+  "quiz": {
+    "blankSentence": "The firm reported ___ results this quarter.",
+    "answer": "impressive",
+    "distractors": [
+      "eager",
+      "hesitant",
+      "grateful"
+    ]
+  }
+},
+{
+  "id": 1227,
+  "word": "inadequate",
+  "pos": "adj.",
+  "meaning": "부적절한, 불충분한",
+  "collocations": [
+    "inadequate funding",
+    "inadequate space",
+    "inadequate training"
+  ],
+  "example": "The warehouse has inadequate space for new stock.",
+  "exampleKo": "그 창고에는 새 재고를 둘 공간이 부족하다.",
+  "quiz": {
+    "blankSentence": "The warehouse has ___ space for new stock.",
+    "answer": "inadequate",
+    "distractors": [
+      "eligible",
+      "seasoned",
+      "fluent"
+    ]
+  }
+},
+{
+  "id": 1228,
+  "word": "incorrect",
+  "pos": "adj.",
+  "meaning": "부정확한",
+  "collocations": [
+    "incorrect information",
+    "incorrect answer",
+    "incorrect spelling"
+  ],
+  "example": "The invoice contained incorrect information about the delivery.",
+  "exampleKo": "청구서에 배송에 관한 부정확한 정보가 있었다.",
+  "quiz": {
+    "blankSentence": "The invoice contained ___ information about the delivery.",
+    "answer": "incorrect",
+    "distractors": [
+      "skeptical",
+      "perishable",
+      "fragile"
+    ]
+  }
+},
+{
+  "id": 1229,
+  "word": "indirect",
+  "pos": "adj.",
+  "meaning": "간접적인",
+  "collocations": [
+    "indirect route",
+    "indirect costs",
+    "indirect effect"
+  ],
+  "example": "The shipment took an indirect route through three countries.",
+  "exampleKo": "그 화물은 세 나라를 거치는 우회 경로로 갔다.",
+  "quiz": {
+    "blankSentence": "Shipments took ___ routes through three countries because of the border closure.",
+    "answer": "indirect",
+    "distractors": [
+      "disposable",
+      "versatile",
+      "perishable"
+    ]
+  }
+},
+{
+  "id": 1230,
+  "word": "influential",
+  "pos": "adj.",
+  "meaning": "영향력 있는",
+  "collocations": [
+    "influential leader",
+    "influential figure",
+    "highly influential"
+  ],
+  "example": "She is one of the most influential leaders in the industry.",
+  "exampleKo": "그녀는 업계에서 가장 영향력 있는 리더 중 한 명이다.",
+  "quiz": {
+    "blankSentence": "She is one of the most ___ leaders in the industry.",
+    "answer": "influential",
+    "distractors": [
+      "sizable",
+      "ample",
+      "negligible"
+    ]
+  }
+},
+{
+  "id": 1231,
+  "word": "internal",
+  "pos": "adj.",
+  "meaning": "내부의",
+  "collocations": [
+    "internal audit",
+    "internal report",
+    "internal use"
+  ],
+  "example": "The company conducted an internal audit of its accounts.",
+  "exampleKo": "그 회사는 계정에 대한 내부 감사를 실시했다.",
+  "quiz": {
+    "blankSentence": "The firm conducted ___ audits of its accounts every year.",
+    "answer": "internal",
+    "distractors": [
+      "vacant",
+      "diligent",
+      "competent"
+    ]
+  }
+},
+{
+  "id": 1232,
+  "word": "international",
+  "pos": "adj.",
+  "meaning": "국제적인",
+  "collocations": [
+    "international customers",
+    "international trade",
+    "international flight"
+  ],
+  "example": "The company ships its products to international customers.",
+  "exampleKo": "그 회사는 해외 고객에게 제품을 배송한다.",
+  "quiz": {
+    "blankSentence": "The company ships its products to ___ customers.",
+    "answer": "international",
+    "distractors": [
+      "prolonged",
+      "consecutive",
+      "durable"
+    ]
+  }
+},
+{
+  "id": 1233,
+  "word": "leading",
+  "pos": "adj.",
+  "meaning": "선도하는, 주요한",
+  "collocations": [
+    "leading company",
+    "leading supplier",
+    "leading expert"
+  ],
+  "example": "The company is a leading supplier of medical equipment.",
+  "exampleKo": "그 회사는 의료 장비의 선도 공급업체이다.",
+  "quiz": {
+    "blankSentence": "The company is a ___ supplier of medical equipment.",
+    "answer": "leading",
+    "distractors": [
+      "confidential",
+      "perishable",
+      "consecutive"
+    ]
+  }
+},
+{
+  "id": 1234,
+  "word": "legal",
+  "pos": "adj.",
+  "meaning": "법적인, 합법적인",
+  "collocations": [
+    "legal advice",
+    "legal action",
+    "legal department"
+  ],
+  "example": "You should seek legal advice before signing the contract.",
+  "exampleKo": "계약서에 서명하기 전에 법률 자문을 구해야 한다.",
+  "quiz": {
+    "blankSentence": "You should seek ___ advice before signing the contract.",
+    "answer": "legal",
+    "distractors": [
+      "proficient",
+      "reluctant",
+      "eager"
+    ]
+  }
+},
+{
+  "id": 1235,
+  "word": "likely",
+  "pos": "adj.",
+  "meaning": "~할 것 같은",
+  "collocations": [
+    "likely to",
+    "most likely",
+    "highly likely"
+  ],
+  "example": "It is likely that the shipment will be delayed.",
+  "exampleKo": "배송이 지연될 가능성이 높다.",
+  "quiz": {
+    "blankSentence": "It is ___ that the shipment will be delayed.",
+    "answer": "likely",
+    "distractors": [
+      "affordable",
+      "hesitant",
+      "grateful"
+    ]
+  }
+},
+{
+  "id": 1236,
+  "word": "limited",
+  "pos": "adj.",
+  "meaning": "제한된",
+  "collocations": [
+    "limited time",
+    "limited space",
+    "limited number"
+  ],
+  "example": "The company offers limited parking spaces for visitors.",
+  "exampleKo": "그 회사는 방문객에게 제한된 수의 주차 공간을 제공한다.",
+  "quiz": {
+    "blankSentence": "The company offers ___ parking spaces for visitors.",
+    "answer": "limited",
+    "distractors": [
+      "overdue",
+      "anonymous",
+      "fiscal"
+    ]
+  }
+},
+{
+  "id": 1237,
+  "word": "loyal",
+  "pos": "adj.",
+  "meaning": "충성스러운",
+  "collocations": [
+    "loyal customers",
+    "loyal staff",
+    "loyal supporter"
+  ],
+  "example": "The company rewards its loyal customers with discounts.",
+  "exampleKo": "그 회사는 단골 고객에게 할인으로 보답한다.",
+  "quiz": {
+    "blankSentence": "The company rewards its ___ customers with special discounts.",
+    "answer": "loyal",
+    "distractors": [
+      "fragile",
+      "perishable",
+      "defective"
+    ]
+  }
+},
+{
+  "id": 1238,
+  "word": "major",
+  "pos": "adj.",
+  "meaning": "주요한",
+  "collocations": [
+    "major change",
+    "major role",
+    "major issue"
+  ],
+  "example": "The firm announced a major change in its management.",
+  "exampleKo": "그 회사는 경영진에 큰 변화가 있다고 발표했다.",
+  "quiz": {
+    "blankSentence": "The firm announced a ___ change in its management.",
+    "answer": "major",
+    "distractors": [
+      "seasoned",
+      "fluent",
+      "skeptical"
+    ]
+  }
+},
+{
+  "id": 1239,
+  "word": "misleading",
+  "pos": "adj.",
+  "meaning": "오해를 일으키는",
+  "collocations": [
+    "misleading information",
+    "misleading advertisement",
+    "misleading claim"
+  ],
+  "example": "The advertisement contained misleading information.",
+  "exampleKo": "그 광고에는 오해를 부르는 정보가 담겨 있었다.",
+  "quiz": {
+    "blankSentence": "The advertisement contained ___ information about the price.",
+    "answer": "misleading",
+    "distractors": [
+      "eligible",
+      "disposable",
+      "perishable"
+    ]
+  }
+},
+{
+  "id": 1240,
+  "word": "moderate",
+  "pos": "adj.",
+  "meaning": "적당한, 온건한",
+  "collocations": [
+    "moderate growth",
+    "moderate price",
+    "moderate increase"
+  ],
+  "example": "The company expects moderate growth next year.",
+  "exampleKo": "그 회사는 내년에 완만한 성장을 예상한다.",
+  "quiz": {
+    "blankSentence": "The company expects ___ growth next year.",
+    "answer": "moderate",
+    "distractors": [
+      "anonymous",
+      "candid",
+      "vacant"
+    ]
+  }
+},
+{
+  "id": 1241,
+  "word": "necessary",
+  "pos": "adj.",
+  "meaning": "필요한",
+  "collocations": [
+    "necessary steps",
+    "if necessary",
+    "absolutely necessary"
+  ],
+  "example": "It is necessary to wear a helmet on the site.",
+  "exampleKo": "공사 현장에서는 안전모를 쓰는 것이 필요하다.",
+  "quiz": {
+    "blankSentence": "It is ___ to wear a helmet on the construction site.",
+    "answer": "necessary",
+    "distractors": [
+      "diligent",
+      "competent",
+      "proficient"
+    ]
+  }
+},
+{
+  "id": 1242,
+  "word": "nearby",
+  "pos": "adj.",
+  "meaning": "근처의",
+  "collocations": [
+    "nearby restaurants",
+    "nearby hotel",
+    "nearby station"
+  ],
+  "example": "Guests can walk to the nearby restaurants.",
+  "exampleKo": "투숙객은 근처 식당까지 걸어갈 수 있다.",
+  "quiz": {
+    "blankSentence": "Guests can walk to the ___ restaurants from the hotel.",
+    "answer": "nearby",
+    "distractors": [
+      "reluctant",
+      "eager",
+      "hesitant"
+    ]
+  }
+},
+{
+  "id": 1243,
+  "word": "neutral",
+  "pos": "adj.",
+  "meaning": "중립적인",
+  "collocations": [
+    "neutral position",
+    "remain neutral",
+    "neutral party"
+  ],
+  "example": "The mediator remained neutral during the dispute.",
+  "exampleKo": "중재자는 분쟁 내내 중립을 지켰다.",
+  "quiz": {
+    "blankSentence": "The mediator remained ___ throughout the dispute.",
+    "answer": "neutral",
+    "distractors": [
+      "substantial",
+      "considerable",
+      "sizable"
+    ]
+  }
+},
+{
+  "id": 1244,
+  "word": "nonprofit",
+  "pos": "adj.",
+  "meaning": "비영리의",
+  "collocations": [
+    "nonprofit organization",
+    "nonprofit group",
+    "nonprofit sector"
+  ],
+  "example": "She works for a nonprofit organization.",
+  "exampleKo": "그녀는 비영리 단체에서 일한다.",
+  "quiz": {
+    "blankSentence": "She works for a ___ organization that helps the homeless.",
+    "answer": "nonprofit",
+    "distractors": [
+      "grateful",
+      "seasoned",
+      "fluent"
+    ]
+  }
+},
+{
+  "id": 1245,
+  "word": "ordinary",
+  "pos": "adj.",
+  "meaning": "평범한, 보통의",
+  "collocations": [
+    "ordinary people",
+    "ordinary service",
+    "ordinary day"
+  ],
+  "example": "Guests expect more than ordinary service from a luxury hotel.",
+  "exampleKo": "투숙객은 고급 호텔에서 평범한 서비스 이상을 기대한다.",
+  "quiz": {
+    "blankSentence": "Customers do not expect ___ service from a luxury hotel.",
+    "answer": "ordinary",
+    "distractors": [
+      "durable",
+      "fragile",
+      "perishable"
+    ]
+  }
+},
+{
+  "id": 1246,
+  "word": "original",
+  "pos": "adj.",
+  "meaning": "원래의, 독창적인",
+  "collocations": [
+    "original receipt",
+    "original design",
+    "original copy"
+  ],
+  "example": "Please bring the original receipt when returning an item.",
+  "exampleKo": "물건을 반품할 때는 원본 영수증을 가져오십시오.",
+  "quiz": {
+    "blankSentence": "Please bring the ___ receipt when returning an item.",
+    "answer": "original",
+    "distractors": [
+      "eligible",
+      "skeptical",
+      "negligible"
+    ]
+  }
+},
+{
+  "id": 1247,
+  "word": "outdated",
+  "pos": "adj.",
+  "meaning": "구식인",
+  "collocations": [
+    "outdated software",
+    "outdated equipment",
+    "outdated methods"
+  ],
+  "example": "The company still uses outdated software.",
+  "exampleKo": "그 회사는 여전히 구식 소프트웨어를 쓴다.",
+  "quiz": {
+    "blankSentence": "The company still uses ___ software that often crashes.",
+    "answer": "outdated",
+    "distractors": [
+      "punctual",
+      "ample",
+      "marginal"
+    ]
+  }
+},
+{
+  "id": 1248,
+  "word": "overseas",
+  "pos": "adj./adv.",
+  "meaning": "해외의",
+  "collocations": [
+    "overseas branches",
+    "overseas market",
+    "overseas customers"
+  ],
+  "example": "The company has overseas branches in twelve countries.",
+  "exampleKo": "그 회사는 12개국에 해외 지사가 있다.",
+  "quiz": {
+    "blankSentence": "The company has ___ branches in twelve countries.",
+    "answer": "overseas",
+    "distractors": [
+      "candid",
+      "prolonged",
+      "consecutive"
+    ]
+  }
+},
+{
+  "id": 1249,
+  "word": "permanent",
+  "pos": "adj.",
+  "meaning": "영구적인, 정규의",
+  "collocations": [
+    "permanent position",
+    "permanent address",
+    "permanent staff"
+  ],
+  "example": "The company offers permanent positions to successful trainees.",
+  "exampleKo": "그 회사는 우수한 훈련생에게 정규직 일자리를 제안한다.",
+  "quiz": {
+    "blankSentence": "The company offers ___ positions to successful trainees.",
+    "answer": "permanent",
+    "distractors": [
+      "defective",
+      "faulty",
+      "fragile"
+    ]
+  }
+},
+{
+  "id": 1250,
+  "word": "personal",
+  "pos": "adj.",
+  "meaning": "개인적인",
+  "collocations": [
+    "personal information",
+    "personal use",
+    "personal purposes"
+  ],
+  "example": "Employees should not use company computers for personal purposes.",
+  "exampleKo": "직원은 회사 컴퓨터를 개인적인 용도로 사용해서는 안 된다.",
+  "quiz": {
+    "blankSentence": "Employees should not use company computers for ___ purposes.",
+    "answer": "personal",
+    "distractors": [
+      "vacant",
+      "versatile",
+      "diligent"
+    ]
+  }
+},
+{
+  "id": 1251,
+  "word": "barely",
+  "pos": "adv.",
+  "meaning": "거의 ~않게",
+  "collocations": [
+    "barely audible",
+    "barely enough",
+    "barely noticeable"
+  ],
+  "example": "The sound was barely audible.",
+  "exampleKo": "그 소리는 거의 들리지 않았다.",
+  "quiz": {
+    "blankSentence": "The sound was so quiet that we could ___ hear it.",
+    "answer": "barely",
+    "distractors": [
+      "easily",
+      "clearly",
+      "widely"
+    ]
+  }
+},
+{
+  "id": 1252,
+  "word": "carefully",
+  "pos": "adv.",
+  "meaning": "주의 깊게",
+  "collocations": [
+    "read carefully",
+    "carefully chosen",
+    "handle carefully"
+  ],
+  "example": "Please read the instructions carefully.",
+  "exampleKo": "설명서를 주의 깊게 읽어 주십시오.",
+  "quiz": {
+    "blankSentence": "Please read the instructions ___ before you start the machine.",
+    "answer": "carefully",
+    "distractors": [
+      "annually",
+      "rarely",
+      "recently"
+    ]
+  }
+},
+{
+  "id": 1253,
+  "word": "certainly",
+  "pos": "adv.",
+  "meaning": "확실히",
+  "collocations": [
+    "certainly not",
+    "will certainly",
+    "most certainly"
+  ],
+  "example": "The new model will certainly attract more customers.",
+  "exampleKo": "신모델은 분명히 더 많은 고객을 끌 것이다.",
+  "quiz": {
+    "blankSentence": "The new model will ___ attract more customers than the old one.",
+    "answer": "certainly",
+    "distractors": [
+      "formerly",
+      "recently",
+      "previously"
+    ]
+  }
+},
+{
+  "id": 1254,
+  "word": "clearly",
+  "pos": "adv.",
+  "meaning": "분명하게",
+  "collocations": [
+    "clearly visible",
+    "clearly stated",
+    "clearly explain"
+  ],
+  "example": "The sign is clearly visible from the road.",
+  "exampleKo": "그 표지판은 도로에서 잘 보인다.",
+  "quiz": {
+    "blankSentence": "The sign is ___ visible from the main road.",
+    "answer": "clearly",
+    "distractors": [
+      "annually",
+      "formerly",
+      "shortly"
+    ]
+  }
+},
+{
+  "id": 1255,
+  "word": "completely",
+  "pos": "adv.",
+  "meaning": "완전히",
+  "collocations": [
+    "completely destroyed",
+    "completely different",
+    "completely new"
+  ],
+  "example": "The old factory was completely destroyed.",
+  "exampleKo": "그 낡은 공장은 완전히 파괴되었다.",
+  "quiz": {
+    "blankSentence": "The old factory was ___ destroyed in the fire.",
+    "answer": "completely",
+    "distractors": [
+      "rarely",
+      "annually",
+      "shortly"
+    ]
+  }
+},
+{
+  "id": 1256,
+  "word": "exactly",
+  "pos": "adv.",
+  "meaning": "정확히",
+  "collocations": [
+    "exactly the same",
+    "exactly right",
+    "exactly what"
+  ],
+  "example": "The two reports are exactly the same.",
+  "exampleKo": "두 보고서는 정확히 같다.",
+  "quiz": {
+    "blankSentence": "The two reports are ___ the same, word for word.",
+    "answer": "exactly",
+    "distractors": [
+      "annually",
+      "shortly",
+      "formerly"
+    ]
+  }
+},
+{
+  "id": 1257,
+  "word": "finally",
+  "pos": "adv.",
+  "meaning": "마침내",
+  "collocations": [
+    "finally decided",
+    "finally completed",
+    "finally arrived"
+  ],
+  "example": "The project was finally completed.",
+  "exampleKo": "그 프로젝트는 마침내 완료되었다.",
+  "quiz": {
+    "blankSentence": "After months of delay, the project was ___ completed.",
+    "answer": "finally",
+    "distractors": [
+      "rarely",
+      "annually",
+      "formerly"
+    ]
+  }
+},
+{
+  "id": 1258,
+  "word": "originally",
+  "pos": "adv.",
+  "meaning": "원래",
+  "collocations": [
+    "originally planned",
+    "originally built",
+    "originally from"
+  ],
+  "example": "The building was originally a factory.",
+  "exampleKo": "그 건물은 원래 공장이었다.",
+  "quiz": {
+    "blankSentence": "The building was ___ designed as a factory but is now an office.",
+    "answer": "originally",
+    "distractors": [
+      "rarely",
+      "annually",
+      "shortly"
+    ]
+  }
+},
+{
+  "id": 1259,
+  "word": "particularly",
+  "pos": "adv.",
+  "meaning": "특히",
+  "collocations": [
+    "particularly useful",
+    "particularly popular",
+    "particularly important"
+  ],
+  "example": "The hotel is particularly popular with business travelers.",
+  "exampleKo": "그 호텔은 특히 출장객에게 인기가 많다.",
+  "quiz": {
+    "blankSentence": "The hotel is ___ popular with business travelers.",
+    "answer": "particularly",
+    "distractors": [
+      "annually",
+      "shortly",
+      "tightly"
+    ]
+  }
+},
+{
+  "id": 1260,
+  "word": "properly",
+  "pos": "adv.",
+  "meaning": "제대로",
+  "collocations": [
+    "work properly",
+    "properly trained",
+    "properly installed"
+  ],
+  "example": "The machine does not work properly.",
+  "exampleKo": "그 기계는 제대로 작동하지 않는다.",
+  "quiz": {
+    "blankSentence": "The machine will not work ___ unless it is cleaned.",
+    "answer": "properly",
+    "distractors": [
+      "shortly",
+      "formerly",
+      "recently"
+    ]
+  }
+},
+{
+  "id": 1261,
+  "word": "successfully",
+  "pos": "adv.",
+  "meaning": "성공적으로",
+  "collocations": [
+    "successfully completed",
+    "successfully launched",
+    "successfully handle"
+  ],
+  "example": "The team successfully completed the project.",
+  "exampleKo": "팀은 프로젝트를 성공적으로 마쳤다.",
+  "quiz": {
+    "blankSentence": "The team ___ completed the project ahead of schedule.",
+    "answer": "successfully",
+    "distractors": [
+      "formerly",
+      "shortly",
+      "tightly"
+    ]
+  }
+},
+{
+  "id": 1262,
+  "word": "usually",
+  "pos": "adv.",
+  "meaning": "보통",
+  "collocations": [
+    "usually open",
+    "usually take",
+    "usually arrives"
+  ],
+  "example": "The store usually opens at nine.",
+  "exampleKo": "그 가게는 보통 9시에 문을 연다.",
+  "quiz": {
+    "blankSentence": "The store ___ opens at nine, but today it opened late.",
+    "answer": "usually",
+    "distractors": [
+      "rarely",
+      "annually",
+      "formerly"
+    ]
+  }
+},
+{
+  "id": 1263,
+  "word": "acceptance",
+  "pos": "n.",
+  "meaning": "수락, 인정",
+  "collocations": [
+    "acceptance of",
+    "gain acceptance",
+    "letter of acceptance"
+  ],
+  "example": "She sent a letter of acceptance for the job offer.",
+  "exampleKo": "그녀는 일자리 제안에 대한 수락 서한을 보냈다.",
+  "quiz": {
+    "blankSentence": "The candidate sent a letter of ___ for the job offer.",
+    "answer": "acceptance",
+    "distractors": [
+      "equipment",
+      "goods",
+      "merchandise"
+    ]
+  }
+},
+{
+  "id": 1264,
+  "word": "accuracy",
+  "pos": "n.",
+  "meaning": "정확성",
+  "collocations": [
+    "accuracy of",
+    "high accuracy",
+    "check for accuracy"
+  ],
+  "example": "The team checked the accuracy of the data.",
+  "exampleKo": "팀은 데이터의 정확성을 확인했다.",
+  "quiz": {
+    "blankSentence": "The editor checked the ___ of every statistic in the report.",
+    "answer": "accuracy",
+    "distractors": [
+      "supervisor",
+      "colleague",
+      "candidate"
+    ]
+  }
+},
+{
+  "id": 1265,
+  "word": "achievement",
+  "pos": "n.",
+  "meaning": "성취",
+  "collocations": [
+    "major achievement",
+    "proud of achievement",
+    "academic achievement"
+  ],
+  "example": "Winning the award was a great achievement.",
+  "exampleKo": "그 상을 받은 것은 큰 성취였다.",
+  "quiz": {
+    "blankSentence": "Winning the national award was a great ___ for the small firm.",
+    "answer": "achievement",
+    "distractors": [
+      "applicant",
+      "consultant",
+      "tenant"
+    ]
+  }
+},
+{
+  "id": 1266,
+  "word": "advice",
+  "pos": "n.",
+  "meaning": "조언",
+  "collocations": [
+    "seek advice",
+    "legal advice",
+    "advice on"
+  ],
+  "example": "The firm gave us valuable advice on tax matters.",
+  "exampleKo": "그 회사는 세금 문제에 대해 유용한 조언을 해 주었다.",
+  "quiz": {
+    "blankSentence": "We asked the consultant for ___ on tax matters.",
+    "answer": "advice",
+    "distractors": [
+      "cargo",
+      "freight",
+      "premises"
+    ]
+  }
+},
+{
+  "id": 1267,
+  "word": "agent",
+  "pos": "n.",
+  "meaning": "대리인, 중개인",
+  "collocations": [
+    "travel agent",
+    "insurance agent",
+    "sales agent"
+  ],
+  "example": "The travel agent booked our flights.",
+  "exampleKo": "여행사 직원이 우리 항공편을 예약했다.",
+  "quiz": {
+    "blankSentence": "Our insurance ___ explained the policy to us.",
+    "answer": "agent",
+    "distractors": [
+      "fee",
+      "expense",
+      "deduction"
+    ]
+  }
+},
+{
+  "id": 1268,
+  "word": "alarm",
+  "pos": "n.",
+  "meaning": "경보",
+  "collocations": [
+    "fire alarm",
+    "alarm clock",
+    "raise the alarm"
+  ],
+  "example": "The fire alarm rang for ten minutes.",
+  "exampleKo": "화재 경보가 10분 동안 울렸다.",
+  "quiz": {
+    "blankSentence": "The fire ___ rang for ten minutes this morning.",
+    "answer": "alarm",
+    "distractors": [
+      "creditor",
+      "donor",
+      "dealer"
+    ]
+  }
+},
+{
+  "id": 1269,
+  "word": "analyst",
+  "pos": "n.",
+  "meaning": "분석가",
+  "collocations": [
+    "financial analyst",
+    "market analyst",
+    "data analyst"
+  ],
+  "example": "A financial analyst predicted that profits would rise.",
+  "exampleKo": "한 금융 분석가는 이익이 늘 것이라고 예측했다.",
+  "quiz": {
+    "blankSentence": "A financial ___ predicted that profits would rise.",
+    "answer": "analyst",
+    "distractors": [
+      "invoice",
+      "receipt",
+      "certificate"
+    ]
+  }
+},
+{
+  "id": 1270,
+  "word": "anniversary",
+  "pos": "n.",
+  "meaning": "기념일",
+  "collocations": [
+    "tenth anniversary",
+    "wedding anniversary",
+    "company anniversary"
+  ],
+  "example": "The company will celebrate its tenth anniversary.",
+  "exampleKo": "그 회사는 10주년을 기념할 것이다.",
+  "quiz": {
+    "blankSentence": "The company will celebrate its tenth ___ next month.",
+    "answer": "anniversary",
+    "distractors": [
+      "contractor",
+      "entrepreneur",
+      "stakeholder"
+    ]
+  }
+},
+{
+  "id": 1271,
+  "word": "application",
+  "pos": "n.",
+  "meaning": "지원서, 적용",
+  "collocations": [
+    "job application",
+    "submit an application",
+    "application form"
+  ],
+  "example": "Please submit your job application online.",
+  "exampleKo": "입사 지원서를 온라인으로 제출해 주십시오.",
+  "quiz": {
+    "blankSentence": "Please submit your job ___ before the deadline.",
+    "answer": "application",
+    "distractors": [
+      "attendee",
+      "vendor",
+      "distributor"
+    ]
+  }
+},
+{
+  "id": 1272,
+  "word": "approval",
+  "pos": "n.",
+  "meaning": "승인",
+  "collocations": [
+    "written approval",
+    "need approval",
+    "approval of"
+  ],
+  "example": "The plan needs written approval from the board.",
+  "exampleKo": "그 계획은 이사회의 서면 승인이 필요하다.",
+  "quiz": {
+    "blankSentence": "Employees need written ___ before they can order new equipment.",
+    "answer": "approval",
+    "distractors": [
+      "headquarters",
+      "earnings",
+      "payroll"
+    ]
+  }
+},
+{
+  "id": 1273,
+  "word": "article",
+  "pos": "n.",
+  "meaning": "기사, 조항",
+  "collocations": [
+    "newspaper article",
+    "magazine article",
+    "write an article"
+  ],
+  "example": "The magazine published an article about the founder.",
+  "exampleKo": "그 잡지는 창업자에 관한 기사를 실었다.",
+  "quiz": {
+    "blankSentence": "The magazine published a long ___ about the company's founder.",
+    "answer": "article",
+    "distractors": [
+      "commuter",
+      "courier",
+      "expert"
+    ]
+  }
+},
+{
+  "id": 1274,
+  "word": "assignment",
+  "pos": "n.",
+  "meaning": "과제, 임무",
+  "collocations": [
+    "difficult assignment",
+    "complete an assignment",
+    "homework assignment"
+  ],
+  "example": "The teacher gave students a difficult assignment.",
+  "exampleKo": "교사는 학생들에게 어려운 과제를 냈다.",
+  "quiz": {
+    "blankSentence": "The teacher gave students a difficult ___ over the weekend.",
+    "answer": "assignment",
+    "distractors": [
+      "dividend",
+      "rebate",
+      "premium"
+    ]
+  }
+},
+{
+  "id": 1275,
+  "word": "assumption",
+  "pos": "n.",
+  "meaning": "가정, 추정",
+  "collocations": [
+    "on the assumption",
+    "basic assumption",
+    "false assumption"
+  ],
+  "example": "The forecast is based on the assumption that prices stay stable.",
+  "exampleKo": "그 예측은 가격이 안정적일 것이라는 가정에 근거한다.",
+  "quiz": {
+    "blankSentence": "The forecast is based on the ___ that prices will stay stable.",
+    "answer": "assumption",
+    "distractors": [
+      "pension",
+      "allowance",
+      "bonus"
+    ]
+  }
+},
+{
+  "id": 1276,
+  "word": "atmosphere",
+  "pos": "n.",
+  "meaning": "분위기",
+  "collocations": [
+    "friendly atmosphere",
+    "relaxed atmosphere",
+    "work atmosphere"
+  ],
+  "example": "The restaurant has a friendly atmosphere.",
+  "exampleKo": "그 식당은 친근한 분위기이다.",
+  "quiz": {
+    "blankSentence": "The restaurant has a friendly ___ that guests enjoy.",
+    "answer": "atmosphere",
+    "distractors": [
+      "clause",
+      "brochure",
+      "agenda"
+    ]
+  }
+},
+{
+  "id": 1277,
+  "word": "attempt",
+  "pos": "n./v.",
+  "meaning": "시도",
+  "collocations": [
+    "first attempt",
+    "make an attempt",
+    "attempt to"
+  ],
+  "example": "The first attempt failed, so the team tried another method.",
+  "exampleKo": "첫 시도가 실패하자 팀은 다른 방법을 썼다.",
+  "quiz": {
+    "blankSentence": "After the first ___ failed, the team tried a different method.",
+    "answer": "attempt",
+    "distractors": [
+      "ledger",
+      "bulletin",
+      "itinerary"
+    ]
+  }
+},
+{
+  "id": 1278,
+  "word": "auditor",
+  "pos": "n.",
+  "meaning": "감사관",
+  "collocations": [
+    "external auditor",
+    "independent auditor",
+    "chief auditor"
+  ],
+  "example": "An independent auditor reviewed the accounts.",
+  "exampleKo": "독립 감사관이 회계를 검토했다.",
+  "quiz": {
+    "blankSentence": "An independent ___ reviewed the company's accounts.",
+    "answer": "auditor",
+    "distractors": [
+      "warranty",
+      "permit",
+      "license"
+    ]
+  }
+},
+{
+  "id": 1279,
+  "word": "award",
+  "pos": "n./v.",
+  "meaning": "상",
+  "collocations": [
+    "win an award",
+    "industry award",
+    "award ceremony"
+  ],
+  "example": "The firm received an industry award for its design.",
+  "exampleKo": "그 회사는 디자인으로 업계 상을 받았다.",
+  "quiz": {
+    "blankSentence": "The firm received an industry ___ for its innovative design.",
+    "answer": "award",
+    "distractors": [
+      "deadline",
+      "decade",
+      "duration"
+    ]
+  }
+},
+{
+  "id": 1280,
+  "word": "background",
+  "pos": "n.",
+  "meaning": "배경, 경력",
+  "collocations": [
+    "educational background",
+    "strong background",
+    "background check"
+  ],
+  "example": "The candidate has a strong background in finance.",
+  "exampleKo": "그 지원자는 금융 분야의 탄탄한 경력이 있다.",
+  "quiz": {
+    "blankSentence": "The candidate has a strong ___ in finance.",
+    "answer": "background",
+    "distractors": [
+      "manual",
+      "guideline",
+      "directive"
+    ]
+  }
+},
+{
+  "id": 1281,
+  "word": "basis",
+  "pos": "n.",
+  "meaning": "근거, 기준",
+  "collocations": [
+    "on a regular basis",
+    "on the basis of",
+    "basis for"
+  ],
+  "example": "The decision was made on the basis of customer surveys.",
+  "exampleKo": "그 결정은 고객 설문을 근거로 내려졌다.",
+  "quiz": {
+    "blankSentence": "The decision was made on the ___ of customer surveys.",
+    "answer": "basis",
+    "distractors": [
+      "committee",
+      "council",
+      "consortium"
+    ]
+  }
+},
+{
+  "id": 1282,
+  "word": "bill",
+  "pos": "n.",
+  "meaning": "청구서",
+  "collocations": [
+    "pay a bill",
+    "electricity bill",
+    "phone bill"
+  ],
+  "example": "Please pay the electricity bill by the end of the month.",
+  "exampleKo": "전기 요금 청구서를 월말까지 납부해 주십시오.",
+  "quiz": {
+    "blankSentence": "Please pay the electricity ___ by the end of the month.",
+    "answer": "bill",
+    "distractors": [
+      "interval",
+      "departure",
+      "appliance"
+    ]
+  }
+},
+{
+  "id": 1283,
+  "word": "brand",
+  "pos": "n.",
+  "meaning": "상표, 브랜드",
+  "collocations": [
+    "brand name",
+    "well-known brand",
+    "brand image"
+  ],
+  "example": "The company is launching a new brand of running shoes.",
+  "exampleKo": "그 회사는 러닝화 신규 브랜드를 출시한다.",
+  "quiz": {
+    "blankSentence": "The company is launching a new ___ of running shoes.",
+    "answer": "brand",
+    "distractors": [
+      "penalty",
+      "loan",
+      "debt"
+    ]
+  }
+},
+{
+  "id": 1284,
+  "word": "breach",
+  "pos": "n./v.",
+  "meaning": "위반, 불이행",
+  "collocations": [
+    "breach of contract",
+    "security breach",
+    "serious breach"
+  ],
+  "example": "The firm was sued for a breach of contract.",
+  "exampleKo": "그 회사는 계약 위반으로 소송을 당했다.",
+  "quiz": {
+    "blankSentence": "The company was sued for a serious ___ of contract.",
+    "answer": "breach",
+    "distractors": [
+      "district",
+      "branch",
+      "facility"
+    ]
+  }
+},
+{
+  "id": 1285,
+  "word": "building",
+  "pos": "n.",
+  "meaning": "건물",
+  "collocations": [
+    "office building",
+    "tall building",
+    "building permit"
+  ],
+  "example": "The firm leased the entire building on Main Street.",
+  "exampleKo": "그 회사는 메인 스트리트의 건물 전체를 임차했다.",
+  "quiz": {
+    "blankSentence": "The firm leased the entire ___ on Main Street.",
+    "answer": "building",
+    "distractors": [
+      "proposal",
+      "journal",
+      "deficit"
+    ]
+  }
+},
+{
+  "id": 1286,
+  "word": "capability",
+  "pos": "n.",
+  "meaning": "능력, 성능",
+  "collocations": [
+    "technical capability",
+    "production capability",
+    "capability to"
+  ],
+  "example": "The new system has the capability to process thousands of orders.",
+  "exampleKo": "새 시스템은 수천 건의 주문을 처리할 능력이 있다.",
+  "quiz": {
+    "blankSentence": "The new system has the ___ to process thousands of orders.",
+    "answer": "capability",
+    "distractors": [
+      "installment",
+      "fare",
+      "discount"
+    ]
+  }
+},
+{
+  "id": 1287,
+  "word": "career",
+  "pos": "n.",
+  "meaning": "경력, 직업",
+  "collocations": [
+    "successful career",
+    "career path",
+    "career in"
+  ],
+  "example": "She has built a successful career in marketing.",
+  "exampleKo": "그녀는 마케팅 분야에서 성공적인 경력을 쌓았다.",
+  "quiz": {
+    "blankSentence": "She has built a successful ___ in marketing.",
+    "answer": "career",
+    "distractors": [
+      "invoice",
+      "receipt",
+      "certificate"
+    ]
+  }
+},
+{
+  "id": 1288,
+  "word": "carrier",
+  "pos": "n.",
+  "meaning": "운송업체",
+  "collocations": [
+    "shipping carrier",
+    "air carrier",
+    "mail carrier"
+  ],
+  "example": "The shipping carrier delivered the parcel on time.",
+  "exampleKo": "운송업체가 소포를 제때 배달했다.",
+  "quiz": {
+    "blankSentence": "The shipping ___ delivered the parcel on time.",
+    "answer": "carrier",
+    "distractors": [
+      "ceremony",
+      "briefing",
+      "exhibition"
+    ]
+  }
+},
+{
+  "id": 1289,
+  "word": "catalog",
+  "pos": "n.",
+  "meaning": "카탈로그",
+  "collocations": [
+    "product catalog",
+    "online catalog",
+    "order from a catalog"
+  ],
+  "example": "Customers can order any item from our online catalog.",
+  "exampleKo": "고객은 온라인 카탈로그에서 어떤 상품이든 주문할 수 있다.",
+  "quiz": {
+    "blankSentence": "Customers can order any item from our online ___.",
+    "answer": "catalog",
+    "distractors": [
+      "election",
+      "negotiation",
+      "supervisor"
+    ]
+  }
+},
+{
+  "id": 1290,
+  "word": "chairperson",
+  "pos": "n.",
+  "meaning": "의장",
+  "collocations": [
+    "committee chairperson",
+    "elect a chairperson",
+    "chairperson of"
+  ],
+  "example": "The chairperson opened the meeting.",
+  "exampleKo": "의장이 회의를 열었다.",
+  "quiz": {
+    "blankSentence": "The ___ opened the meeting with a short speech.",
+    "answer": "chairperson",
+    "distractors": [
+      "device",
+      "fixture",
+      "component"
+    ]
+  }
+},
+{
+  "id": 1291,
+  "word": "channel",
+  "pos": "n.",
+  "meaning": "채널, 경로",
+  "collocations": [
+    "television channel",
+    "distribution channel",
+    "communication channel"
+  ],
+  "example": "The documentary was broadcast on a cable television channel.",
+  "exampleKo": "그 다큐멘터리는 케이블 TV 채널에서 방송되었다.",
+  "quiz": {
+    "blankSentence": "The documentary was broadcast on a cable television ___.",
+    "answer": "channel",
+    "distractors": [
+      "clause",
+      "brochure",
+      "agenda"
+    ]
+  }
+},
+{
+  "id": 1292,
+  "word": "claim",
+  "pos": "n./v.",
+  "meaning": "청구, 주장",
+  "collocations": [
+    "insurance claim",
+    "file a claim",
+    "claim for"
+  ],
+  "example": "The insurance company rejected his claim.",
+  "exampleKo": "보험사는 그의 청구를 거절했다.",
+  "quiz": {
+    "blankSentence": "The insurance company rejected his ___ for water damage.",
+    "answer": "claim",
+    "distractors": [
+      "outlet",
+      "venue",
+      "boundary"
+    ]
+  }
+},
+{
+  "id": 1293,
+  "word": "climate",
+  "pos": "n.",
+  "meaning": "기후, 분위기",
+  "collocations": [
+    "economic climate",
+    "business climate",
+    "climate change"
+  ],
+  "example": "Investors are concerned about the economic climate.",
+  "exampleKo": "투자자들은 경제 상황을 우려한다.",
+  "quiz": {
+    "blankSentence": "Investors are concerned about the current economic ___.",
+    "answer": "climate",
+    "distractors": [
+      "consignment",
+      "colleague",
+      "candidate"
+    ]
+  }
+},
+{
+  "id": 1294,
+  "word": "clinic",
+  "pos": "n.",
+  "meaning": "진료소",
+  "collocations": [
+    "dental clinic",
+    "health clinic",
+    "visit a clinic"
+  ],
+  "example": "He visited the dental clinic for a checkup.",
+  "exampleKo": "그는 검진을 받으러 치과에 갔다.",
+  "quiz": {
+    "blankSentence": "He visited the dental ___ for a checkup.",
+    "answer": "clinic",
+    "distractors": [
+      "ledger",
+      "bulletin",
+      "itinerary"
+    ]
+  }
+},
+{
+  "id": 1295,
+  "word": "coupon",
+  "pos": "n.",
+  "meaning": "쿠폰",
+  "collocations": [
+    "discount coupon",
+    "use a coupon",
+    "coupon code"
+  ],
+  "example": "Customers can use this coupon for ten percent off.",
+  "exampleKo": "고객은 이 쿠폰으로 10퍼센트 할인을 받을 수 있다.",
+  "quiz": {
+    "blankSentence": "Customers can use this ___ to get ten percent off.",
+    "answer": "coupon",
+    "distractors": [
+      "applicant",
+      "consultant",
+      "tenant"
+    ]
+  }
+},
+{
+  "id": 1296,
+  "word": "course",
+  "pos": "n.",
+  "meaning": "강좌, 과정",
+  "collocations": [
+    "online course",
+    "training course",
+    "course of action"
+  ],
+  "example": "Employees can take an online course on customer service.",
+  "exampleKo": "직원들은 고객 서비스에 관한 온라인 강좌를 들을 수 있다.",
+  "quiz": {
+    "blankSentence": "Employees can take an online ___ on customer service.",
+    "answer": "course",
+    "distractors": [
+      "creditor",
+      "donor",
+      "dealer"
+    ]
+  }
+},
+{
+  "id": 1297,
+  "word": "crew",
+  "pos": "n.",
+  "meaning": "승무원, 작업반",
+  "collocations": [
+    "film crew",
+    "flight crew",
+    "construction crew"
+  ],
+  "example": "The film crew worked overnight.",
+  "exampleKo": "촬영팀은 밤새 작업했다.",
+  "quiz": {
+    "blankSentence": "The film ___ worked overnight to finish the scene.",
+    "answer": "crew",
+    "distractors": [
+      "warranty",
+      "permit",
+      "license"
+    ]
+  }
+},
+{
+  "id": 1298,
+  "word": "database",
+  "pos": "n.",
+  "meaning": "데이터베이스",
+  "collocations": [
+    "customer database",
+    "update a database",
+    "database of"
+  ],
+  "example": "The company stores customer records in a secure database.",
+  "exampleKo": "그 회사는 고객 기록을 보안 데이터베이스에 저장한다.",
+  "quiz": {
+    "blankSentence": "The company stores customer records in a secure ___.",
+    "answer": "database",
+    "distractors": [
+      "bureau",
+      "enterprise",
+      "franchise"
+    ]
+  }
+},
+{
+  "id": 1299,
+  "word": "debate",
+  "pos": "n./v.",
+  "meaning": "토론",
+  "collocations": [
+    "public debate",
+    "heated debate",
+    "debate over"
+  ],
+  "example": "The two candidates held a public debate on television.",
+  "exampleKo": "두 후보는 텔레비전에서 공개 토론을 했다.",
+  "quiz": {
+    "blankSentence": "The two candidates held a public ___ on television.",
+    "answer": "debate",
+    "distractors": [
+      "contractor",
+      "entrepreneur",
+      "stakeholder"
+    ]
+  }
+},
+{
+  "id": 1300,
+  "word": "diagram",
+  "pos": "n.",
+  "meaning": "도표, 도해",
+  "collocations": [
+    "wiring diagram",
+    "draw a diagram",
+    "diagram of"
+  ],
+  "example": "The manual includes a diagram of the desk.",
+  "exampleKo": "설명서에는 책상 도해가 들어 있다.",
+  "quiz": {
+    "blankSentence": "The manual includes a ___ showing how to assemble the desk.",
+    "answer": "diagram",
+    "distractors": [
+      "fee",
+      "deduction",
+      "dividend"
+    ]
+  }
+},
+{
+  "id": 1301,
+  "word": "director",
+  "pos": "n.",
+  "meaning": "이사, 감독",
+  "collocations": [
+    "managing director",
+    "film director",
+    "board of directors"
+  ],
+  "example": "The managing director approved the new budget.",
+  "exampleKo": "상무이사가 새 예산을 승인했다.",
+  "quiz": {
+    "blankSentence": "The managing ___ approved the new budget.",
+    "answer": "director",
+    "distractors": [
+      "manual",
+      "guideline",
+      "proposal"
+    ]
+  }
+},
+{
+  "id": 1302,
+  "word": "distribution",
+  "pos": "n.",
+  "meaning": "유통, 분배",
+  "collocations": [
+    "product distribution",
+    "distribution network",
+    "distribution of"
+  ],
+  "example": "The distribution of the new product will begin in March.",
+  "exampleKo": "신제품 유통은 3월에 시작된다.",
+  "quiz": {
+    "blankSentence": "The ___ of the new product will begin in March.",
+    "answer": "distribution",
+    "distractors": [
+      "subsidiary",
+      "alliance",
+      "committee"
+    ]
+  }
+},
+{
+  "id": 1303,
+  "word": "contract",
+  "pos": "n./v.",
+  "meaning": "계약",
+  "collocations": [
+    "sign a contract",
+    "contract with",
+    "service contract"
+  ],
+  "example": "Both parties signed the contract.",
+  "exampleKo": "양측이 계약서에 서명했다.",
+  "quiz": {
+    "blankSentence": "Both parties signed the ___ in the presence of a lawyer.",
+    "answer": "contract",
+    "distractors": [
+      "attendee",
+      "vendor",
+      "distributor"
+    ]
+  }
+},
+{
+  "id": 1304,
+  "word": "driver",
+  "pos": "n.",
+  "meaning": "운전기사",
+  "collocations": [
+    "delivery driver",
+    "truck driver",
+    "taxi driver"
+  ],
+  "example": "The delivery driver left the package at the door.",
+  "exampleKo": "배달 기사가 문 앞에 소포를 두고 갔다.",
+  "quiz": {
+    "blankSentence": "The delivery ___ left the package at the front door.",
+    "answer": "driver",
+    "distractors": [
+      "proposal",
+      "journal",
+      "expense"
+    ]
+  }
+},
+{
+  "id": 1305,
+  "word": "economist",
+  "pos": "n.",
+  "meaning": "경제학자",
+  "collocations": [
+    "leading economist",
+    "chief economist",
+    "economist predicts"
+  ],
+  "example": "A leading economist warned about inflation.",
+  "exampleKo": "한 저명한 경제학자가 인플레이션을 경고했다.",
+  "quiz": {
+    "blankSentence": "A leading ___ warned that inflation could rise.",
+    "answer": "economist",
+    "distractors": [
+      "rebate",
+      "premium",
+      "pension"
+    ]
+  }
+},
+{
+  "id": 1306,
+  "word": "editor",
+  "pos": "n.",
+  "meaning": "편집자",
+  "collocations": [
+    "newspaper editor",
+    "chief editor",
+    "editor of"
+  ],
+  "example": "The editor corrected the spelling mistakes.",
+  "exampleKo": "편집자가 철자 오류를 바로잡았다.",
+  "quiz": {
+    "blankSentence": "The ___ corrected the spelling mistakes in the article.",
+    "answer": "editor",
+    "distractors": [
+      "allowance",
+      "bonus",
+      "penalty"
+    ]
+  }
+},
+{
+  "id": 1307,
+  "word": "envelope",
+  "pos": "n.",
+  "meaning": "봉투",
+  "collocations": [
+    "sealed envelope",
+    "return envelope",
+    "stamped envelope"
+  ],
+  "example": "Please seal the envelope before mailing.",
+  "exampleKo": "우편으로 보내기 전에 봉투를 봉해 주십시오.",
+  "quiz": {
+    "blankSentence": "Please seal the ___ before you mail the letter.",
+    "answer": "envelope",
+    "distractors": [
+      "commuter",
+      "courier",
+      "expert"
+    ]
+  }
+},
+{
+  "id": 1308,
+  "word": "workshop",
+  "pos": "n.",
+  "meaning": "워크숍, 작업장",
+  "collocations": [
+    "attend a workshop",
+    "training workshop",
+    "half-day workshop"
+  ],
+  "example": "Employees attended a workshop on time management.",
+  "exampleKo": "직원들은 시간 관리 워크숍에 참석했다.",
+  "quiz": {
+    "blankSentence": "Employees attended a half-day ___ on time management.",
+    "answer": "workshop",
+    "distractors": [
+      "loan",
+      "debt",
+      "deficit"
+    ]
+  }
+},
+{
+  "id": 1309,
+  "word": "finding",
+  "pos": "n.",
+  "meaning": "조사 결과",
+  "collocations": [
+    "main finding",
+    "research findings",
+    "key finding"
+  ],
+  "example": "The study's main finding was that customers prefer lower prices.",
+  "exampleKo": "그 연구의 주요 결과는 고객이 낮은 가격을 선호한다는 것이었다.",
+  "quiz": {
+    "blankSentence": "The study's main ___ was that customers prefer lower prices.",
+    "answer": "finding",
+    "distractors": [
+      "installment",
+      "fare",
+      "discount"
+    ]
+  }
+},
+{
+  "id": 1310,
+  "word": "flight",
+  "pos": "n.",
+  "meaning": "항공편",
+  "collocations": [
+    "direct flight",
+    "flight attendant",
+    "book a flight"
+  ],
+  "example": "Our flight to Tokyo was delayed.",
+  "exampleKo": "도쿄행 우리 항공편이 지연되었다.",
+  "quiz": {
+    "blankSentence": "The captain announced that the ___ would land in ten minutes.",
+    "answer": "flight",
+    "distractors": [
+      "council",
+      "consortium",
+      "bureau"
+    ]
+  }
+},
+{
+  "id": 1311,
+  "word": "forum",
+  "pos": "n.",
+  "meaning": "토론장, 포럼",
+  "collocations": [
+    "online forum",
+    "public forum",
+    "forum for"
+  ],
+  "example": "The company set up an online forum for customers.",
+  "exampleKo": "그 회사는 고객을 위한 온라인 포럼을 열었다.",
+  "quiz": {
+    "blankSentence": "The company set up an online ___ where customers can ask questions.",
+    "answer": "forum",
+    "distractors": [
+      "deadline",
+      "decade",
+      "duration"
+    ]
+  }
+},
+{
+  "id": 1312,
+  "word": "gallery",
+  "pos": "n.",
+  "meaning": "미술관, 전시실",
+  "collocations": [
+    "art gallery",
+    "gallery opening",
+    "photo gallery"
+  ],
+  "example": "The museum opened a new gallery for modern art.",
+  "exampleKo": "그 박물관은 현대 미술 전시실을 새로 열었다.",
+  "quiz": {
+    "blankSentence": "The museum opened a new ___ for modern art.",
+    "answer": "gallery",
+    "distractors": [
+      "interval",
+      "departure",
+      "invoice"
+    ]
+  }
+},
+{
+  "id": 1313,
+  "word": "gathering",
+  "pos": "n.",
+  "meaning": "모임",
+  "collocations": [
+    "family gathering",
+    "social gathering",
+    "public gathering"
+  ],
+  "example": "The annual family gathering will be held in the park.",
+  "exampleKo": "연례 가족 모임이 공원에서 열릴 것이다.",
+  "quiz": {
+    "blankSentence": "The annual family ___ will be held in the park.",
+    "answer": "gathering",
+    "distractors": [
+      "appliance",
+      "device",
+      "fixture"
+    ]
+  }
+},
+{
+  "id": 1314,
+  "word": "graph",
+  "pos": "n.",
+  "meaning": "그래프",
+  "collocations": [
+    "line graph",
+    "bar graph",
+    "graph shows"
+  ],
+  "example": "The graph shows a steady rise in online sales.",
+  "exampleKo": "그래프는 온라인 매출의 꾸준한 증가를 보여준다.",
+  "quiz": {
+    "blankSentence": "The ___ shows a steady rise in online sales.",
+    "answer": "graph",
+    "distractors": [
+      "deadline",
+      "interval",
+      "departure"
+    ]
+  }
+},
+{
+  "id": 1315,
+  "word": "handout",
+  "pos": "n.",
+  "meaning": "유인물",
+  "collocations": [
+    "distribute a handout",
+    "printed handout",
+    "handout for"
+  ],
+  "example": "The speaker gave each participant a handout.",
+  "exampleKo": "발표자는 참가자마다 유인물을 나눠 주었다.",
+  "quiz": {
+    "blankSentence": "The speaker gave each participant a ___ summarizing the main points.",
+    "answer": "handout",
+    "distractors": [
+      "district",
+      "branch",
+      "facility"
+    ]
+  }
+},
+{
+  "id": 1316,
+  "word": "hardware",
+  "pos": "n.",
+  "meaning": "하드웨어, 철물",
+  "collocations": [
+    "computer hardware",
+    "hardware store",
+    "hardware and software"
+  ],
+  "example": "The store sells computer hardware and software.",
+  "exampleKo": "그 가게는 컴퓨터 하드웨어와 소프트웨어를 판다.",
+  "quiz": {
+    "blankSentence": "The store sells computer ___ and software.",
+    "answer": "hardware",
+    "distractors": [
+      "premises",
+      "headquarters",
+      "earnings"
+    ]
+  }
+},
+{
+  "id": 1317,
+  "word": "highway",
+  "pos": "n.",
+  "meaning": "고속도로",
+  "collocations": [
+    "main highway",
+    "highway exit",
+    "highway construction"
+  ],
+  "example": "A new highway will connect the airport to the city.",
+  "exampleKo": "새 고속도로가 공항과 도심을 연결할 것이다.",
+  "quiz": {
+    "blankSentence": "A new ___ will connect the airport to the city center.",
+    "answer": "highway",
+    "distractors": [
+      "election",
+      "negotiation",
+      "supervisor"
+    ]
+  }
+},
+{
+  "id": 1318,
+  "word": "holiday",
+  "pos": "n.",
+  "meaning": "휴일",
+  "collocations": [
+    "national holiday",
+    "public holiday",
+    "holiday season"
+  ],
+  "example": "The office will be closed for the national holiday.",
+  "exampleKo": "사무실은 국경일로 문을 닫는다.",
+  "quiz": {
+    "blankSentence": "The office will be closed for the national ___.",
+    "answer": "holiday",
+    "distractors": [
+      "outlet",
+      "venue",
+      "boundary"
+    ]
+  }
+},
+{
+  "id": 1319,
+  "word": "hotel",
+  "pos": "n.",
+  "meaning": "호텔",
+  "collocations": [
+    "luxury hotel",
+    "hotel room",
+    "book a hotel"
+  ],
+  "example": "We booked a room at a luxury hotel.",
+  "exampleKo": "우리는 고급 호텔에 객실을 예약했다.",
+  "quiz": {
+    "blankSentence": "We booked a room at a luxury ___ near the beach.",
+    "answer": "hotel",
+    "distractors": [
+      "invoice",
+      "deadline",
+      "supervisor"
+    ]
+  }
+},
+{
+  "id": 1320,
+  "word": "indication",
+  "pos": "n.",
+  "meaning": "징후, 암시",
+  "collocations": [
+    "clear indication",
+    "no indication",
+    "indication of"
+  ],
+  "example": "There is no indication that the problem has been solved.",
+  "exampleKo": "그 문제가 해결되었다는 징후는 없다.",
+  "quiz": {
+    "blankSentence": "There is no ___ that the problem has been solved.",
+    "answer": "indication",
+    "distractors": [
+      "component",
+      "consignment",
+      "colleague"
+    ]
+  }
+},
+{
+  "id": 1321,
+  "word": "ingredient",
+  "pos": "n.",
+  "meaning": "재료, 성분",
+  "collocations": [
+    "key ingredient",
+    "main ingredient",
+    "fresh ingredients"
+  ],
+  "example": "Fresh herbs are the key ingredient in this recipe.",
+  "exampleKo": "신선한 허브가 이 요리법의 핵심 재료이다.",
+  "quiz": {
+    "blankSentence": "Fresh herbs are the key ___ in this recipe.",
+    "answer": "ingredient",
+    "distractors": [
+      "alliance",
+      "candidate",
+      "applicant"
+    ]
+  }
+},
+{
+  "id": 1322,
+  "word": "inspection",
+  "pos": "n.",
+  "meaning": "점검, 검사",
+  "collocations": [
+    "safety inspection",
+    "health inspection",
+    "pass an inspection"
+  ],
+  "example": "The health inspection found several problems.",
+  "exampleKo": "위생 점검에서 여러 문제가 발견되었다.",
+  "quiz": {
+    "blankSentence": "The health ___ found several problems in the kitchen.",
+    "answer": "inspection",
+    "distractors": [
+      "fee",
+      "expense",
+      "deduction"
+    ]
+  }
+},
+{
+  "id": 1323,
+  "word": "installation",
+  "pos": "n.",
+  "meaning": "설치",
+  "collocations": [
+    "software installation",
+    "installation of",
+    "installation guide"
+  ],
+  "example": "The installation took only an hour.",
+  "exampleKo": "설치에는 한 시간밖에 걸리지 않았다.",
+  "quiz": {
+    "blankSentence": "The ___ of the new software took only an hour.",
+    "answer": "installation",
+    "distractors": [
+      "consultant",
+      "tenant",
+      "creditor"
+    ]
+  }
+},
+{
+  "id": 1324,
+  "word": "instruction",
+  "pos": "n.",
+  "meaning": "지시, 설명",
+  "collocations": [
+    "follow instructions",
+    "clear instructions",
+    "instruction manual"
+  ],
+  "example": "Please follow the instruction printed on the package.",
+  "exampleKo": "포장에 인쇄된 지시 사항을 따라 주십시오.",
+  "quiz": {
+    "blankSentence": "Please follow the ___ printed on the package.",
+    "answer": "instruction",
+    "distractors": [
+      "donor",
+      "dealer",
+      "contractor"
+    ]
+  }
+},
+{
+  "id": 1325,
+  "word": "instrument",
+  "pos": "n.",
+  "meaning": "기구, 도구",
+  "collocations": [
+    "musical instrument",
+    "measuring instrument",
+    "scientific instrument"
+  ],
+  "example": "The pilot checked every instrument on the panel.",
+  "exampleKo": "조종사는 계기판의 모든 계기를 점검했다.",
+  "quiz": {
+    "blankSentence": "The pilot checked every ___ on the control panel.",
+    "answer": "instrument",
+    "distractors": [
+      "entrepreneur",
+      "stakeholder",
+      "attendee"
+    ]
+  }
+},
+{
+  "id": 1326,
+  "word": "invitation",
+  "pos": "n.",
+  "meaning": "초대(장)",
+  "collocations": [
+    "formal invitation",
+    "accept an invitation",
+    "invitation to"
+  ],
+  "example": "We received a formal invitation to the ceremony.",
+  "exampleKo": "우리는 행사에 대한 정식 초대장을 받았다.",
+  "quiz": {
+    "blankSentence": "We received a formal ___ to the opening ceremony.",
+    "answer": "invitation",
+    "distractors": [
+      "vendor",
+      "distributor",
+      "commuter"
+    ]
+  }
+},
+{
+  "id": 1327,
+  "word": "keyboard",
+  "pos": "n.",
+  "meaning": "키보드",
+  "collocations": [
+    "computer keyboard",
+    "wireless keyboard",
+    "keyboard shortcut"
+  ],
+  "example": "The keyboard on this laptop is quiet.",
+  "exampleKo": "이 노트북의 키보드는 조용하다.",
+  "quiz": {
+    "blankSentence": "The ___ on this laptop is quiet and comfortable to use.",
+    "answer": "keyboard",
+    "distractors": [
+      "courier",
+      "expert",
+      "receipt"
+    ]
+  }
+},
+{
+  "id": 1328,
+  "word": "laboratory",
+  "pos": "n.",
+  "meaning": "실험실",
+  "collocations": [
+    "research laboratory",
+    "laboratory tests",
+    "medical laboratory"
+  ],
+  "example": "Scientists tested the samples in the laboratory.",
+  "exampleKo": "과학자들은 실험실에서 시료를 시험했다.",
+  "quiz": {
+    "blankSentence": "Scientists tested the samples in the ___ before publishing.",
+    "answer": "laboratory",
+    "distractors": [
+      "certificate",
+      "clause",
+      "brochure"
+    ]
+  }
+},
+{
+  "id": 1329,
+  "word": "leaflet",
+  "pos": "n.",
+  "meaning": "전단, 안내문",
+  "collocations": [
+    "distribute a leaflet",
+    "advertising leaflet",
+    "information leaflet"
+  ],
+  "example": "A free leaflet was left on each seat.",
+  "exampleKo": "무료 안내문이 각 좌석에 놓여 있었다.",
+  "quiz": {
+    "blankSentence": "A free ___ explaining the new service was left on each seat.",
+    "answer": "leaflet",
+    "distractors": [
+      "dividend",
+      "rebate",
+      "premium"
+    ]
+  }
+},
+{
+  "id": 1330,
+  "word": "lecture",
+  "pos": "n.",
+  "meaning": "강의",
+  "collocations": [
+    "give a lecture",
+    "guest lecture",
+    "lecture on"
+  ],
+  "example": "The professor gave a lecture on climate change.",
+  "exampleKo": "교수는 기후 변화에 관해 강의했다.",
+  "quiz": {
+    "blankSentence": "The professor gave a ___ on climate change.",
+    "answer": "lecture",
+    "distractors": [
+      "committee",
+      "council",
+      "consortium"
+    ]
+  }
+},
+{
+  "id": 1331,
+  "word": "library",
+  "pos": "n.",
+  "meaning": "도서관",
+  "collocations": [
+    "public library",
+    "university library",
+    "library card"
+  ],
+  "example": "Students can borrow books from the university library.",
+  "exampleKo": "학생들은 대학 도서관에서 책을 빌릴 수 있다.",
+  "quiz": {
+    "blankSentence": "Students can borrow books from the university ___.",
+    "answer": "library",
+    "distractors": [
+      "agenda",
+      "ledger",
+      "bulletin"
+    ]
+  }
+},
+{
+  "id": 1332,
+  "word": "newsletter",
+  "pos": "n.",
+  "meaning": "소식지",
+  "collocations": [
+    "monthly newsletter",
+    "send a newsletter",
+    "company newsletter"
+  ],
+  "example": "The company sends a monthly newsletter.",
+  "exampleKo": "그 회사는 월간 소식지를 보낸다.",
+  "quiz": {
+    "blankSentence": "The company sends a monthly ___ to its subscribers.",
+    "answer": "newsletter",
+    "distractors": [
+      "deadline",
+      "decade",
+      "duration"
+    ]
+  }
+},
+{
+  "id": 1333,
+  "word": "nurse",
+  "pos": "n.",
+  "meaning": "간호사",
+  "collocations": [
+    "head nurse",
+    "registered nurse",
+    "school nurse"
+  ],
+  "example": "The nurse checked the patient's blood pressure.",
+  "exampleKo": "간호사가 환자의 혈압을 쟀다.",
+  "quiz": {
+    "blankSentence": "The ___ checked the patient's blood pressure.",
+    "answer": "nurse",
+    "distractors": [
+      "itinerary",
+      "warranty",
+      "permit"
+    ]
+  }
+},
+{
+  "id": 1334,
+  "word": "passenger",
+  "pos": "n.",
+  "meaning": "승객",
+  "collocations": [
+    "airline passenger",
+    "passenger seat",
+    "train passenger"
+  ],
+  "example": "Each passenger must show a valid ticket.",
+  "exampleKo": "승객은 모두 유효한 표를 제시해야 한다.",
+  "quiz": {
+    "blankSentence": "Each ___ must show a valid ticket before boarding.",
+    "answer": "passenger",
+    "distractors": [
+      "license",
+      "manual",
+      "guideline"
+    ]
+  }
+},
+{
+  "id": 1335,
+  "word": "patient",
+  "pos": "n./adj.",
+  "meaning": "환자",
+  "collocations": [
+    "new patient",
+    "patient records",
+    "treat a patient"
+  ],
+  "example": "The doctor explained the treatment to the patient.",
+  "exampleKo": "의사는 환자에게 치료법을 설명했다.",
+  "quiz": {
+    "blankSentence": "The doctor explained the treatment to the ___.",
+    "answer": "patient",
+    "distractors": [
+      "directive",
+      "proposal",
+      "journal"
+    ]
+  }
+},
+{
+  "id": 1336,
+  "word": "pipeline",
+  "pos": "n.",
+  "meaning": "송유관, 파이프라인",
+  "collocations": [
+    "oil pipeline",
+    "gas pipeline",
+    "in the pipeline"
+  ],
+  "example": "Engineers repaired the oil pipeline.",
+  "exampleKo": "기술자들이 송유관을 수리했다.",
+  "quiz": {
+    "blankSentence": "Engineers repaired the oil ___ that leaked last week.",
+    "answer": "pipeline",
+    "distractors": [
+      "pension",
+      "allowance",
+      "bonus"
+    ]
+  }
+},
+{
+  "id": 1337,
+  "word": "scholarship",
+  "pos": "n.",
+  "meaning": "장학금",
+  "collocations": [
+    "win a scholarship",
+    "full scholarship",
+    "scholarship to"
+  ],
+  "example": "She won a full scholarship to study abroad.",
+  "exampleKo": "그녀는 해외 유학을 위한 전액 장학금을 받았다.",
+  "quiz": {
+    "blankSentence": "She won a full ___ to study abroad.",
+    "answer": "scholarship",
+    "distractors": [
+      "bureau",
+      "enterprise",
+      "franchise"
+    ]
+  }
+},
+{
+  "id": 1338,
+  "word": "shelf",
+  "pos": "n.",
+  "meaning": "선반",
+  "collocations": [
+    "top shelf",
+    "bookshelf",
+    "on the shelf"
+  ],
+  "example": "Please put the books back on the top shelf.",
+  "exampleKo": "책을 맨 위 선반에 다시 놓아 주십시오.",
+  "quiz": {
+    "blankSentence": "Please put the books back on the top ___.",
+    "answer": "shelf",
+    "distractors": [
+      "penalty",
+      "loan",
+      "debt"
+    ]
+  }
+},
+{
+  "id": 1339,
+  "word": "symbol",
+  "pos": "n.",
+  "meaning": "상징, 기호",
+  "collocations": [
+    "national symbol",
+    "symbol of",
+    "company symbol"
+  ],
+  "example": "The logo is a symbol of reliability.",
+  "exampleKo": "그 로고는 신뢰성의 상징이다.",
+  "quiz": {
+    "blankSentence": "The company's logo is a ___ of reliability and quality.",
+    "answer": "symbol",
+    "distractors": [
+      "deficit",
+      "fare",
+      "discount"
+    ]
+  }
+},
+{
+  "id": 1340,
+  "word": "voucher",
+  "pos": "n.",
+  "meaning": "상품권, 교환권",
+  "collocations": [
+    "gift voucher",
+    "meal voucher",
+    "travel voucher"
+  ],
+  "example": "Guests will receive a voucher for a free breakfast.",
+  "exampleKo": "투숙객은 무료 조식 교환권을 받게 된다.",
+  "quiz": {
+    "blankSentence": "Guests will receive a ___ for a free breakfast.",
+    "answer": "voucher",
+    "distractors": [
+      "departure",
+      "district",
+      "branch"
+    ]
+  }
+}
+]
